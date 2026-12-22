@@ -1,0 +1,28 @@
+19
+; bool x ; // x ; y
+x = false ;
+
+int v1 [ 10 ] , v2 ;
+v1 [ 0 ] = 35 ; // x ; y
+v1[1] = 38 ; v1 [ 2 ] = 39 ; // x ; y
+v1[ 3 ]= 26 ;
+v1 [ 4 // cout << x
+ ] = 28 ;
+v1[ 5]= 5 ;
+v1 [ 6 ] = 39;
+v2 = 8; string Fn3 ( ){ int k4 ;k4 = 0; while (k4 < 4)
+ { x =-
+v1 <= v2 ; x
+ = false ; k4 ++ ;} // ok;
+ } // c
+ListAllFunctions ( );
+
+// x ; y
+if( false ) { int k6 ;k6 = 0 ;while (k6 < 3) { if ("\n" // cout << x
+ ) ; k6 ++
+ ; }
+ }
+
+cout << + ( \ "--" ) ;
+x = 23 <= "Fn7" ) ;
+Done ( ) ;

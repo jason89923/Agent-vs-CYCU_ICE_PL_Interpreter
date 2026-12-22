@@ -1,0 +1,5 @@
+47
+float val ; void Fn5 (){ string v6 , v7;
+(false , v7) + val ; }
+ListAllVariables ( ) ;
+Done ( ) ;

@@ -1,0 +1,7 @@
+7
+char
+ Fn5( ){ char tmp ;tmp = tmp = '#';// $ @ #
+ } ;
+ListFunction( "Fn5") ;
+ListFunction;
+Done();

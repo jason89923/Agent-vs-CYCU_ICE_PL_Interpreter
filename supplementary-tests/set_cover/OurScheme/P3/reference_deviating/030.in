@@ -1,0 +1,2 @@
+30
+(define a 5) (define (nv2 x) (> x 5) ) (nv2 (list (cond ((> 02147483648 a) +679.8813)))) 

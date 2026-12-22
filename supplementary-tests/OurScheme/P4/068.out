@@ -1,0 +1,8 @@
+Welcome to OurScheme!
+
+> b defined
+
+> ERROR (string=? with incorrect argument type) : b
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

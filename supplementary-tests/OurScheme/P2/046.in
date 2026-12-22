@@ -1,0 +1,4 @@
+46
+(eqv? (if (= 607.37550 3) b) "tab hereTherea b")
+(define a (- 7 +440.38879))
+(/ 0 a)

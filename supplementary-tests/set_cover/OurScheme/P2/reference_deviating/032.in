@@ -1,0 +1,2 @@
+32
+(cond (.9057 (eqv? t 'Hi) (string>? )) )

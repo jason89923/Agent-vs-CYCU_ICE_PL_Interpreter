@@ -1,0 +1,21 @@
+void F( int p0 ) { int loc ; p0 = $ ;
+p0 = 1 ;
+loc = 2 ;
+p0 = 3 ; }
+p0 = 4 ;
+Done();
+#####
+{ int w ; w = $ ;
+w = 1 ;
+}
+w = 2 ;
+Done();
+#####
+void F( int p0 ) { int loc ; p0 = 1 ; }
+p0 = 4 ;
+void G( int q ) { int loc ; { int inner ; inner = $ ;
+inner = 2 ; q = 1 ; loc = 1 ;
+}
+inner = 3 ;
+q = 4 ;
+Done();

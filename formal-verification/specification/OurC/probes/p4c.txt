@@ -1,0 +1,10 @@
+int _x ;
+x = $ ;
+x = 1 + ;
+x = y ;
+cout << "a\tb|" ;
+cout << "a\\b|" ;
+cout << "a\qb|" ;
+cout << 1.5 ;
+cout << "\n" << 1 ;
+Done();

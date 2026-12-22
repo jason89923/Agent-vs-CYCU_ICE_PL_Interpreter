@@ -1,0 +1,65 @@
+43
+string a2 ;
+a2 = "\n" // ok;
+ ;
+string c1 [ 10] ; // c
+c1 [ 0 ] = "OK"; // x ; y
+c1[ 1] = "hi" ;
+c1 [ 2 ] = "x\n"; // c
+c1 [ 3 ] = "x\n" ;
+c1[ 6 ]= "a b" ;
+c1 [ 7 ] = "\n" ;
+c1[ 8 ] = " " ;
+c1 [9] = "\n"; // c
+string cnt;
+cnt = "\n"; // c
+int v1 ;
+v1 = 37 ; // x ; y
+"Value : " ;
+cout << chArray1 ;
+{ int k2 ; k2 = 0 ; while( k2 < 1 ){ { int k3 ;k3
+ = 0 ; while( k3 <
+ 4 ) {{ int k4 ;k4 = 0 ; while ( k4 < // 123
+ 4 ) {cout << // 123
+ ( 3.0 )+ 1.25 // TODO
+ * 100.5 <<
+"\n" ; ( v1) << 1 == (1.5 <= v1 ? false ? 100.5 : 2.5 : ( 0.2 ));cout << cnt + ( 30 )<< (v1 - // 123
+ 2.5 ) << c1[k4 ] + c1 [7]<< "\n" ; k4 ++ ; } } {
+ } k3 ++;} }{ int k5; k5 = 0 ; while( k5 < 4 ) { 27 * ( v1 <<
+ 2 ) ;v1 = ++ v1 ; k5 ++ ;}}k2 ++ ; }}
+100.5 ;
+{ }
+char Fn8 ()
+ { int k9 ; k9 = 0; while (k9
+ < 3) { int k10 ; k10 = 0;while ( k10 < 1 )
+ {'#'; k10
+ ++
+ ;} } } // c
+v1 =(false ? false // ok;
+ ? 0.5 : 7. :( .5 )) ;
+c1 [ 4 - 1 ]+= 32 + 8 - ( .5);
+
+int Fn13 ( ){
+ string v14 ,c1 ;v14 = "a b" ;c1 = "Value : " ;return + (32 ) ; } cout << ( 16 < v1 ? 17 : v1 ++ ) << Fn13() )* 39 ;
+// c
+char Fn21 ( bool p0 ) { if (
+ ( false ) ) p0 = v1 >= // if ( x )
+ ( v1 *= v1 + v1 ) ; if ( ! p0 ) p0 =( v1 += 36 )> v1 -- * ( 27 + v1 ); return
+ 'a'; }
+ListAllVariables ( ) ; // c
+char Fn22 (void){int k27;k27 = 0 ;do{'#' ; cout // $ @ #
+ << v1 // x+y
+ << ( 1 + 18 < 7. - 2.5
+ ) << "\n" ; k27 ++ ; } while( k27 // end
+ < 4 ) ; } cout << ( true .5 ) << "\n" ;
+( v1 <= 0) ? '#' : 'Q' ;
+
+ListFunction( "Fn13" ) ;
+ListFunction( "Fn21" ) ;
+
+ListFunction( "Fn22" ) ;
+ListFunction( "Fn8" ) ;
+
+Done ( 
+ ) 
+ ;cout << 10 

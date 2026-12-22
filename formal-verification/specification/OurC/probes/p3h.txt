@@ -1,0 +1,10 @@
+int x ;
+#####
+int x ;
+x = 1 +
+#####
+int F( int n ) { return F( n ) ; }
+Done();
+#####
+int x ;
+x = 1 ; // c

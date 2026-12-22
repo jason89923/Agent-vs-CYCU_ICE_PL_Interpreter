@@ -1,0 +1,8 @@
+60
+bool tmp ,z , cnt;
+z = false ;
+cnt = true ; if ( z || cnt ) cout << 36 * 3.0 / 2 << - 100.5
+ << "\n"; else { }
+Done ( 
+ ) 
+ ;cout 

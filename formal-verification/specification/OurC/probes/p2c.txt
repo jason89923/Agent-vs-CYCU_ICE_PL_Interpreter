@@ -1,0 +1,36 @@
+int g, h[10] ;
+void G( void ) { return ; }
+float f ;
+void F( int a, float & b, char c[ 5 ], string & d[3], bool e ) {
+  int x, y[3] ; float z;
+  x = -a + +b - !e ; x++ ; ++x ; --y[1] ; y[2]-- ;
+  x += 1 ; x -= 2 ; x *= 3 ; x /= 4 ; x %= 5 ;
+  if ( x > 0 ) x = 1 ; else if ( x < 0 ) x = 2 ; else { x = 3 ; }
+  if ( x ) { } else ;
+  while ( x ) x-- ;
+  while(x){x--;y[0]=x;}
+  do x++ ; while ( x < 10 ) ;
+  do { x++ ; } while ( x < 10 ) ;
+  ;
+  { }
+  {{ x = 1 ; }}
+  x = ( x ) ? x : ( x , x ) ;
+  x = a<<2>>1 ; x = a <= b && b >= a || a != b && a == b ;
+  x = 'a' ; z = 1.50 ; z = .5 ; z = 3. ; z = 0023 ; d[1] = "hi there" ;
+  x = a & b | c ^ d ;
+  G( a, b, c, d, e ) ; G() ; G( ) ;
+  return ;
+  return x + 1 ;
+  cout << x << "\n" ;
+  cin >> x >> y[ 1 ] ;
+  x = - - a ; x = -(a) ; x = !(a > b) ;
+}
+int H() { }
+ListFunction( "F" ) ;
+ListFunction( "G" ) ;
+ListFunction( "H" ) ;
+ListVariable( "h" ) ;
+ListVariable( "g" ) ;
+ListVariable( "f" ) ;
+ListAllFunctions() ;
+Done();

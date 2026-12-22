@@ -1,0 +1,10 @@
+86
+this_is_a_name := .5 ;
+ + this_is_a_name;
+a := 1.0
+* ( 29
+ * 44 )/ 0030 + this_is_a_name / 31 ;
+Total := - 9 * 31 + 41 * a - this_is_a_name + 26 / 7.0 ;
+monthsPerYear := 6 * a ;
+ 1.0 - monthsPerYear
+* Total * a + Total / 0.5 / 2.5 ; 16 ; quit$#

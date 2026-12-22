@@ -1,0 +1,2 @@
+83
+(cond ((display-string "") (> 'a 1) ) (number->string 28))

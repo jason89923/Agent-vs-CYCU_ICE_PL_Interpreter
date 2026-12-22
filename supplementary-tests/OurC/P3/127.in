@@ -1,0 +1,46 @@
+127
+= 'a' // $ @ #
+v1 = 'z';
+int a1 , a2; // c
+a1 = 8; // x ; y
+a2 = 21 // a := b
+ ;
+
+int tmp ;
+tmp = 35;
+int v2 ,v3 , f1 ; v2 = 28 ; v3 = 29 ;
+f1 = 10 ; string val [ 8] ;
+val [ // ok;
+ 0 ] = "OK" ; // x ; y
+val [1 ] = "Value : " ; // c
+val [2 ]= " " ;
+val [3 ]= "--" ;
+val [ 4 ]= "hi" ;
+if ( ! ( false ))if (25 * 14 != ( // x+y
+ f1 *= 8 ) // note
+ ) a1 = (
+ v2 ++ ) << 1 ; else { } // x ; y
+
+{}
+
+bool arr, g4; // x ; y
+arr = false ; g4 = false ;
+
+ListAllFunctions( ) ;
+}
+{int k9 ; k9 = 0; while( k9 < 4 ) { // x+y
+ ; {int k10; k10 = 0 ; while ( k10 < 4) { {a2 *= a1
+ --
+ << 3 ; 'Q' ;
+false ? +
+ ( "a b") :( "a b" + .5); }(val[ // TODO
+k9 ] ) + val
+ [ k10 ] ;k10 ++; }}k9
+ ++ ;} }
+{}
+if (false || arr ) { int k12 ;k12 = 0 ;while ( k12 <
+ 1 ){ val [ 4 ] = "x\n" ;k12 ++ ; } }else cout <<( a2 -= 1 * 14) ;
+
+ =
+ true; tmp /= 6 ;} k21 ++ ; }}
+Done();

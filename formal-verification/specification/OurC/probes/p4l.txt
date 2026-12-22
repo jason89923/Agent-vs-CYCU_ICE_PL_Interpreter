@@ -1,0 +1,24 @@
+void A( int x ) { int k ; k = 0 ; do { k++ ; } while ( k < 2 ) ; cout << "A" ; }
+{ int j ; j = 0 ; do { A( 1 ) ; j++ ; } while ( j < 2 ) ; }
+cout << "ok" ;
+Done();
+#####
+void A( int x ) { int k ; k = 0 ; while ( k < 2 ) { k++ ; } cout << "A" ; }
+{ int j ; j = 0 ; do { A( 1 ) ; j++ ; } while ( j < 2 ) ; }
+cout << "ok" ;
+Done();
+#####
+void A( int x ) { int k ; k = 0 ; do { k++ ; } while ( k < 2 ) ; cout << "A" ; }
+{ int j ; j = 0 ; while ( j < 2 ) { A( 1 ) ; j++ ; } }
+cout << "ok" ;
+Done();
+#####
+int F() { return 3 ; }
+{ int j ; j = 0 ; do { cout << F() ; j++ ; } while ( j < 2 ) ; }
+cout << "ok" ;
+Done();
+#####
+int arr ; string v1 ; arr = 2 ; v1 = "s" ;
+v1 = ( ( arr = 1.25 ) + v1 ) ;
+cout << v1 << arr ;
+Done();

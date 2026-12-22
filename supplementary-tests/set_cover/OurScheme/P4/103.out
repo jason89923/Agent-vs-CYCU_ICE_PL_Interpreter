@@ -1,0 +1,12 @@
+Welcome to OurScheme!
+
+> nv2 defined
+
+> ERROR (LAMBDA format) : ( lambda
+  ( car
+  )
+  1
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

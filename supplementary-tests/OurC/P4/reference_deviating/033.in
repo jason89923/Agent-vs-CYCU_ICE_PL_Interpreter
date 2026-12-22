@@ -1,0 +1,41 @@
+33
+string v1 ; // x ; y
+v1 = "hi";
+
+bool v2 [5] , arr [5 ] , v3;
+
+arr [ 2 ]= true ; arr [ 3 ] = false ;
+arr[ 4] = false ;
+v3 = false ;
+float x ;
+
+x = 3.0 ; // x ; y
+cout << false << ( v1 + x ) ;
+v3 = .5 * 3 <= ( true ? // $ @ #
+ 8 : 12 ) / 8 ;
+&& v3 ? ' ' : // x ; y
+bool Fn8( string y0, bool val1 ){char b1 ;b1 = '7' ; return true ? true : ( v2[2 ]) ; }
+char Sum [6] , v17 , val[5 ] ; // x ; y
+Sum[ 0 ] = '7' // $ @ #
+ ;
+Sum [ 1 ] = 'a';
+Sum [ 2 ] = 'a' ;
+
+char Fn18( int p0 , int & p1 ) { int k19 ;k19 = 0 ;while ( k19
+< 4) { v17 = Sum [ 3 ]= 'z'; k19 ++ ; } } void Fn20() {{ v1 +=( false ? "x\n" ] = 20 ; v25[ 6 ]= 27; v25[7
+ ] = 33 ; }else v17 = Sum [0 ] ;}
+void Fn26 ( int p0, float val1 ,
+ float p2 ) {
+ val1 -=( p2 += x ) ; string
+ c1 , v27 ; c1 = "Value : "; v27 = "OK";}
+cout <<
+ Fn8 << v17 << << - .5 ; // x ; y
+;
+int Fn28(string p0,char & p1 6 ] = 10.5; // ok;
+ v29 [7 ] // ok;
+ = .5; c1 = 7. ; v30 = 2.5 ; (" " )if (false ) return // end
+ 39;return 25 % 7; }
+ListFunction( "Fn18" ) ; // x ; y
+ListFunction( "Fn26" ) ;
+ListFunction( "Fn8" ) ; // x ; y
+Done();

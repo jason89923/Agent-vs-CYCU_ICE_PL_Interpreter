@@ -1,0 +1,16 @@
+100
+int a2 ; // x ; y
+a2 = 10;
+string tmp[ 8 ];
+tmp [ 2 // TODO
+ ] = "a b"; tmp [ 3 ] = "--" ; // c
+tmp [ 4 ] // x+y
+ = "x\n" ; // c
+tmp [ 5] = "hi" ; tmp[6] = "\n" ;
+{ int k2 ; k2 // hello
+= 0
+ ; do {30;cout <<(tmp [ 4 - 1]
+ += false ? "a b" // note
+ : "--") <<( a2 >> 1) * ( false ? 1.25 : 100.5 )<< ( 39 + a2 ) / 1 << "\n" ; k2 ++ ; } while( k2 < 2 ) ; } // c
+@ '7' ;} while ; }
+Done();

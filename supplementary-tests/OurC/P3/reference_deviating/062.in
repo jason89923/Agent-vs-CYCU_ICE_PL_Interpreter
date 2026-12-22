@@ -1,0 +1,8 @@
+62
+bool v5 ,_u;
+ListVariable ("v5" ) ; != 13 )// ok;
+ { int k6;
+ k6 = 0
+ ; do{ cout << ( .5 );k6 ++;} while(k6
+ < 2) ; } ListAllVariables ;
+Done();

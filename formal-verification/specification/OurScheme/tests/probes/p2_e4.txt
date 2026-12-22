@@ -1,0 +1,30 @@
+1
+(eval '(eval '(define q 6)))
+q
+(begin (eval '(define q 7)))
+(car (list (eval '(define q 7))))
+(define (ev x) (eval x))
+(ev '(define q 8))
+(eval 1 2)
+(define (g) (set! r 8) r)
+(g)
+r
+(define (h) (define z 1))
+(h)
+(lambda () (define z 1))
+((lambda () (define z 1)))
+(define (h2) (exit))
+(h2)
+(define (h3) (clean-environment))
+(h3)
+(read)
+(1 2 . 3)
+(read) )
+(read)
+(1 . 2 3)
+(begin (read))"abc
+(read 1)
+(define x (read)) (1 2
+3)
+x
+(read)

@@ -1,0 +1,69 @@
+48
+char v1 ;
+v1 = '7' ;
+float arr;
+arr = .5 ; // x ; y
+if( 3 > arr // note
+ ? arr != arr : true ? true : false )v1 = .5 > 1.5 ? v1 : '#' ; // c
+char G ( float p0 // x+y
+){ true || true; bool v2;v2 = true ;{v2 // if ( x )
+ = ( true ? 30 : 18 ) -( "hi" , 16 ) < p0 * ( 4 * 33) ; { ; // a := b
+ arr
+ ++ - - .5 ;
+ }
+ int Sum , v3 ,v4;Sum = 9;v3 = 21; v4 = 26 ; } if ( false ) return 'a' ; return v1 ; }
+ListAllFunctions( ) ;
+int G ( int & p0,
+ char p1, char p2 )
+ {char a1 [ 5 ],z [ 6 ]
+ ,c1 ;a1 [0
+ ] = // end
+ 'Q'; a1[1 ] = 'z' ;a1 [ 2] = 'a' ; a1 [ 3] = 'a' ; a1[ 4 ] = 'z' ;z [ 0]= ' '
+ ;z[ 1 ]= 'z' ; // end
+ z [ 2 ] = 'z'; z[ 3 // end
+ ]= 'Q' ; z [ 4 ] = '7' ; z [ 5 ]= 'Q' ;c1 = 'z' ; {float v6[ 10 ] ,val,_u ; v6 [ 0
+ ] = 1.5; v6 [1 ] = 2.5 ;v6 // cout << x
+ [2] = 1.5; v6[ 3 ] = 10.5 ; // x+y
+ v6 [ 4]= 0.5 ; v6 [ 5]= 0.2 ; v6 [ 6 ]= 3.0 ;v6 [ 7 ]= .5; v6[ 8 // 123
+ ] = 2.5 ; v6[ 9
+ ] = 1.5;val = 0.5 ; _u = 100.5; }{ int k7 ;k7 = 0 ; while (k7 < 2){arr =(+
+28 << 1 )- 1.5 ; k7 ++ ; } } if (false)
+ return 39 ; return ( p0 % 7 ) ; }
+{ { }{; } } } // x ; y
+char // note
+Fn9 ( ) { int cnt
+ [ 5 ],f1[ 8 ]
+ ; // if ( x )
+ ; return 'z'; } arr; Fn9 ( ) + hello135 ;
+string Fn10 ( char arr0, int p1,
+ bool p2) // hello
+ { int k12 ;k12 = 0
+ ; while(
+ k12 < 1) {
+ if ( + p1 < 19) p2 = p2 = true ||( true ? true : // 123
+ true ) // if ( x )
+ ;arr0
+ = v1 = 'a' ; ( arr // 123
+ < 19 ? ("OK" ) : ( "\n")) +( true ? 35 : 8 ) + 13 ; }} {if( 28 * 31 == arr / 4)v1 = ! true || 3.0 < .5 ? 'Q' : 'a' ;}k17 ++;} } // c
+v1 = 'a' ;
+bool b1 , v22 [5] ; // c
+b1 = true;
+v22 [ 0] = false;
+v22 [1] = true ;
+v22 [ 2 ]= false ;
+v22 // a := b
+ [ 3 ] = false;
+v22 [4] = false; bool Show( int & p0, float & arr1 ) { int k26;k26 << "\n" ; ( ( 1.5 - 1.5 ) * 26, (v22 [ 0 ] // TODO
+? 8 : 11 ) ); k26 ++ ; }
+ } // c
+25 ; // c
+{
+ }
+{
+ } ListFunction( "Fn10" ) ; // x ; y
+ListFunction( "Fn9" ) ; // x ; y
+ListFunction( "Show" ) ;
+
+Done ( 
+ ) 
+ ;cout 

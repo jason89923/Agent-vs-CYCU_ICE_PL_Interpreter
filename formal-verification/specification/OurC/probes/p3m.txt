@@ -1,0 +1,19 @@
+int k ;
+k = 0 ; do { cout << k ; k++ ; } while ( k < 3 ) ;
+cout << "x" ;
+Done();
+#####
+int k ;
+{ k = 0 ; do { cout << k ; k++ ; } while ( k < 3 ) ; }
+cout << "x" ;
+Done();
+#####
+int k ;
+k = 0 ; do k++ ; while ( k < 3 ) ;
+cout << k ;
+Done();
+#####
+int k ;
+{ int j ; j = 0 ; do { cout << j ; j++ ; } while ( j < 3 ) ; }
+cout << "x" ;
+Done();

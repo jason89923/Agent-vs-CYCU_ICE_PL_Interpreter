@@ -1,0 +1,18 @@
+1
+(define x 10)
+(define (f x) (let ((y (* x 2))) (set! y (+ y 1)) (set! x 0) (list x y)))
+(f 5)
+x
+(define (g) (set! newglobal 42) newglobal)
+(g)
+newglobal
+(let ((x 1)) (let ((y 2)) (set! x 100) (list x y)))
+x
+(define (h a) (let ((a 7) (b a)) (list a b)))
+(h 3)
+(let ((f (lambda (n) (* n n)))) (f 4))
+(define (k) (let ((z 1)) ((lambda () z))))
+(k)
+(let ((a 1) (a 2)) a)
+(define (two x x) x)
+(two 1 2)

@@ -1,0 +1,3 @@
+77
+(define a 5)
+(or (write t) (write (if (= a -56) a)))

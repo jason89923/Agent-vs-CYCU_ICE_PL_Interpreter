@@ -1,0 +1,11 @@
+83
+); // c
+int v1 , c1, cnt ;
+v1 = 10;
+c1 = 22 ;
+cnt = 36; if( true ) {cout << ( true ? "\n" : "\n") << "\n" ; cnt =( cnt -= 16) ; cout << + 1.25 << (false ? 'a' // note
+ +
+ "x\n" : false ? "\n" : "\n") << '7' ; + c1 ; }
+float f1 [ 4 ] = 10.5 // ok;
+ ;
+Done();

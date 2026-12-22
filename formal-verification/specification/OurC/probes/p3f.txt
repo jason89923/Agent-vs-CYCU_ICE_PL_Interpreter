@@ -1,0 +1,103 @@
+int i ; float f ; string s ; bool b ; char c ;
+cout << "a\tb|a\\b|a\qb|a\0b|a\"" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << 'x' << '\' << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << ( i = 3.7 ) << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << ( f = 3 ) << "|\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+s = 'c' ; cout << s << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+s = 5 ; cout << s << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+s = 2.5 ; cout << s << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+s = true ; cout << s << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 0 ; b = false && ( ( i = 5 ) > 0 ) ; cout << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 0 ; b = true || ( ( i = 5 ) > 0 ) ; cout << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 0 ; cout << ( true ? 1 : ( i = 5 ) ) << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 0 ; cout << ( i++ ) << ( ++i ) << ( i-- ) << ( --i ) << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+f = 1.5 ; f++ ; cout << f ; f += 1 ; cout << f ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 5 ; i += 2.7 ; cout << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 5 ; i *= 2.5 ; cout << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 7 ; i /= 2 ; cout << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+i = 7 ; i %= 4 ; cout << i << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+s = "x" ; s += 1 ; cout << s << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << ( 6 & 3 ) << ( 6 | 3 ) << ( 6 ^ 3 ) << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << ( cout << 5 ) << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << ( 1 , 2 ) << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << 1 + 2 * 3 - 4 / 2 % 3 << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+cout << ( 1 < 2 == 2 > 1 ) << "\n" ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+return ;
+Done();
+#####
+int i ; float f ; string s ; bool b ; char c ;
+return 5 ;
+Done();

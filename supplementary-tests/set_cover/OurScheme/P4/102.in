@@ -1,0 +1,2 @@
+102
+(define x1 (string-append "@#$\\\"a b\q()There" (create-error-object "?")))

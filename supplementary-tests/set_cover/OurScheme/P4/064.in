@@ -1,0 +1,2 @@
+64
+(define fn (and (write ".\n ") (> () 10) ))

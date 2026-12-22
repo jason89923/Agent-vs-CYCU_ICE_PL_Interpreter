@@ -1,0 +1,6 @@
+bool b, c[3] ;
+bool F( bool p, bool & q, bool r[ 3 ] ) { bool loc ; loc = p ; return loc ; }
+ListVariable( "b" ) ;
+ListVariable( "c" ) ;
+ListFunction( "F" ) ;
+Done();

@@ -1,0 +1,34 @@
+int x ;
+void F() { }
+x = x( 1 ) ;
+x = F ;
+x = F() ;
+int F ;
+F = F() ;
+void x() { }
+ListAllVariables() ;
+ListAllFunctions() ;
+cout << x ;
+x = cout ;
+cin >> x ;
+x = cin ;
+x = Done ;
+x = ListAllVariables ;
+int cout ;
+Done();
+#####
+int x ;
+if ( x ) x = 1 ;
+$ x = 2 ;
+x = 3 ;
+if ( x ) x = 1 ;
+else x = $ ;
+if ( x ) x = 1 ;
+x = 5 ; y ;
+if ( x ) x = 1 ; y ;
+while ( x ) { int z ; z = 1 ; } z = 1 ;
+{ int w ; } w = 1 ;
+void G( int a ) { int b ; { int c ; } c = 1 ; }
+void G( int a ) { int b ; { int c ; } b = a ; }
+void H( int a ) { x = a ; a = y ; }
+Done();

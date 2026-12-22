@@ -1,0 +1,2 @@
+92
+(and (eval (display-string "a b@#$")) (cond ((< 304.8 0) set! )))

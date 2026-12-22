@@ -1,0 +1,15 @@
+{
+ "comment": "Root causes that cannot be found by the automatic per-level runs. 'noarg' = the binary is run without command-line arguments, exactly as the judge runs it.",
+ "findings": [
+  {
+   "id": "manual-gptdoc-autolevel",
+   "subject": "gpt-doc",
+   "language": "OurScheme",
+   "project": 2,
+   "variant": "noarg",
+   "category": "wrong value",
+   "note": "gpt-doc/OurScheme has no project switch: without arguments it guesses the level from the input (sessionMode: evaluator only if one of the first 12 forms is (clean-environment), (verbose ...) or (verbose?)). A Project 2-4 input that does not start with such a form is processed as Project 1 (echoed instead of evaluated). The campaign runs gpt-doc with argv[1] = level, so this root cause is recorded manually.",
+   "input": "1\n(define a 5)\n(+ a 1)\n(exit)\n"
+  }
+ ]
+}

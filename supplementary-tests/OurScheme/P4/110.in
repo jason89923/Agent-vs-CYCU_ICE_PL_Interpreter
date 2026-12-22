@@ -1,0 +1,2 @@
+110
+(define a 2.5) (define (f n z) (set! n (nv 1))) (define (nv x) (cond ((> x 5) x))) (let ((y (f a(set! a a)))) >= ) 

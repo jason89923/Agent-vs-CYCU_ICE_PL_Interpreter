@@ -1,0 +1,36 @@
+int a_1, _b ;
+int x ;
+x = 1 $ 2 ;
+x = 3 @ ;
+x = 'a' ;
+x = '\n' ;
+x = 'ab' ;
+x = "a\"b" ;
+x = .5 + 3. + 0023 + 35.67 ;
+x = . ;
+x = true + false ;
+x = a ? 1 : 2 ;
+x = x /* c */ + 1 ;
+x = # ;
+x = 1 ;
+ListAllVariables ( ) ;
+Done();
+#####
+int x ;
+x = "abc
+x = 1;
+x = 'a
+x = 2;
+x = '';
+x = ';
+Done();
+#####
+int x;
+x = 1 ; y = 2 ; x = 3 ;
+x = 1 ; x = $ ; x = 3 ;
+x = 1 ; 
+  y
+  = 3 ;
+x = 1 ; x = 
+  3 + y ;
+Done();

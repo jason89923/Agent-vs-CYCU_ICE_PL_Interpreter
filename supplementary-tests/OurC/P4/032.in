@@ -1,0 +1,42 @@
+32
+float v1 [ 8 ] , tmp ;
+
+v1[ 0 // $ @ #
+]= 3.0 ;
+v1 [1 ]= 10.5 ;
+v1 [ 2 ] = 7.; // c
+v1[ 3]= 1.5 ; // c
+v1 [ 4]= 1.5 ;
+v1[ 5] // note
+ = 7.; // x ; y
+v1 [6 ] = .5 ; v1[7 ] = 1.25 ;
+tmp = 10.5;
+float v2;
+v2 = 0.5 ;
+
+if( ! true)'a'; else v1 [ 2 ]-= 38 != 31 ? (26 // ok;
+) : true ? 36 : 5 ; // c
+cout << 'Q' << "a b" + v1 [3] + (true ? "OK" : "x\n" ) << '#' << false ;
+float Fn7 ( string & val0 ,36 )- 6 << "\n" ; if (
+ false) return 20 * v1[7] + 1 * 0.5 ;return ( tmp) * ( 'Q', 11)
+ ; } // c
+cout << v2 ++ *<< tmp ++ << << !( 21 == 7.) + chArray1;
+int f1, s1 ;
+f1 = 26 ; s1 = 9; // x ; y
+ListVariable ( "s1") ;
+char Fn8 ( ) { int v9[ 10 ]
+ , v10[ 8]
+ ;v9 [
+ 0]= 11 ;v9[ 1]= 7 ;v9[ 2]= 35; v9 [ 7 ] = 24; v9 [ 8 ]
+ = 17; v9 [9 ] = 38 ;v10 [ 0] = 28 // hello
+ ;
+ v10 [5 ]= 25;v10 [ 6 ] = 37 ; v10 [7 ] = 34 ; }char Fn18 ( void ) { // note
+ v2 *=( false ? s1 : 14) ; - tmp <=
+( v2) + ( 22 ) ; return ' '; }
+
+ : "hi"; ; k19 ++ ;}
+ } { }} // x ; y
+string v21 [ 8] ; // x ; y
+v21 [ 0 ]= "\n" ; ) ; // x ; y
+ListFunction( "Fn8" ) ; // c
+Done();

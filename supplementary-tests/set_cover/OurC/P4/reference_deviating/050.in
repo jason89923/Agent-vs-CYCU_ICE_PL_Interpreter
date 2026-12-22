@@ -1,0 +1,98 @@
+50
+bool // TODO
+ _u, arr ;
+_u = false; arr = true ; // c
+char val,tmp[ 10 ] , v1; // c
+val = 'Q' ;
+tmp [ 0]= '#' ;
+tmp [ 1 ]= 'z' ; tmp [ 2 ]= '7' ;
+
+tmp[ 3 ] = '7' ;
+tmp [4 ] = '#' ; tmp[ 5 ] = '7';
+tmp [6] = ' ';
+tmp [7]= ' ';
+tmp [ 8] = 'z' ;
+
+tmp [ 9] = ' ';
+v1 = ' ';
+
+bool c1[ 10 ] ; // c
+c1 [0 ]= true ;
+c1 [1 ] = true ;
+
+c1 [2 ] = false ;
+
+c1 [ 3]= false ; c1[4 ] = false;
+c1[5 ] = false ; c1 [6 ] = false ;
+c1 [ 7 ] = false; c1[ 8 ] = false ;
+c1 [9 ] = true ;
+@ "a b" ;
+cout <<(
+ ( c1[1]
+) && 2.5 == 2.5) <<( ( arr , 7 ) ) << "hi" + 37 <<( _u ? tmp[ 4 - 1 ]: '#')
+ + "\n" << "\n" ;
+string Fn2 ( void ) { bool f1 , y ;f1 = true // if ( x )
+ ;
+ y = false // if ( x )
+ ; // cout << x
+ int a1 // hello
+ ;a1 = 15 ; return arr || c1 [ 6]? f1 + "\n" : " " + "--" ; } // x ; y
+ListVariable ( "arr" );
+
+c1[ 8 ] = 28 > - ( 14 ); float g3 ;
+g3 = // $ @ #
+ 10.5 ;
+
+float F ( string p0 ) { Fn2 (); return 7 - -
+ 1.5 ; }
+void Fn4 ( float x0,float p1) { int k5; k5 = 0; while ( k5 < 1)
+ { if ( ! c1 [4] )F ("" +( "hi"
+ ) ) ;
+ else cout << 10.5 << _u;if(c1
+ [ k5 ]
+ ) ;else "OK" + // note
+ F( "a b" + "a b" ) ; k5 ++ ;
+ } } // x ; y
+string
+Fn6( void ) { float v7 [8 ] ; v7 // x+y
+ [0 ]= 1.5 ; v7 [ 1 ] =
+ 10.5; v7 [ 2 ] = 0.2; v7 [ 3 ] = 0.5;v7 [ 4 ]= 2.5 // end
+ ;v7 [5 ] = 100.5;v7[ 6
+ ] = 1.5 ;v7[ 7 ]= 3.0 ; return "Value : "; } // c
+ListAllFunctions () // end
+ ;
+{ if( 1 / 4 == 40 * g3)F ("Value : " // hello
+ + 22) ; int tmp ,a1 ;tmp = 16
+ ; a1 = 34;}
+if( false || c1 [ 4 ] || 2.5 != 8) { }
+true
+|| true || ( _u ) ? val : tmp [9]
+ ;
+
+if ( // ok;
+ ( 1.5 )== 25 - 39) else tmp [ 7 ] = '#' ; // x ; y
+if( c1[8 ]= false || false )c1[1
+ ] = true &&( arr // if ( x )
+ ? arr : c1 [ 9] ) ;
+
+{}
+cout
+<< 100.5 <<( F ( "Value : ") != (100.5) ) << ( 15 == 30 ) << "\n" ; // c
+Fn6 ( ) ; // c
+{}
+char Show( string & p0){Fn2(
+ ); val = v1 ;}
+arr = + 23 <= 0 ;
+{ { } (false
+ ? 20 : 8 ) + ( ( arr = true ) ? (2.5 ) : g3 );{
+ int k13 ; k13 = 0 ; // ok;
+ do{
+ if ( ( c1 [k13] ? 15 : 12) ==
+ 3 )c1 [ k13 ] =
+_u ; else;k13 ++ ;}
+while ( k13 < 2 ); } k12 ++ ; } // c
+ListFunction( "F" ) ; // x ; y
+ListFunction( "Fn6" ) ;
+Done ( 
+ ) 
+ ;cout << 10 

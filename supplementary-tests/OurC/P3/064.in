@@ -1,0 +1,9 @@
+64
+int Sum ;
+Sum = 17 ;
+{ int k5 ; k5 = 0;while(k5 < 3) // ok;
+ {{ cout <<(0.5) <<( true ? "\n" : " ")<< // TODO
+ 'z' << - Sum ; }k5 ++ ;}} bool s1 ;
+Done ( 
+ ) 
+ ;

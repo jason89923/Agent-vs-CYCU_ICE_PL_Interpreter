@@ -1,0 +1,11 @@
+int x, i, j ;
+i = 1 ; cout << i++ + ++i ; cout << " " << i << "\n" ;
+i = 1 ; cout << ++i + i++ ; cout << " " << i << "\n" ;
+i = 1 ; j = i++ + ++i ; cout << j << " " << i << "\n" ;
+i = 1 ; cout << i++ * 10 + i ; cout << " " << i << "\n" ;
+i = 1 ; cout << ( i++ ) + ( ++i ) ; cout << " " << i << "\n" ;
+i = 1 ; cout << i + ++i ; cout << " " << i << "\n" ;
+i = 1 ; cout << i++ + i++ ; cout << " " << i << "\n" ;
+i = 1 ; cout << ++i + ++i ; cout << " " << i << "\n" ;
+i = 1 ; cout << i++ - -i ; cout << " " << i << "\n" ;
+Done();

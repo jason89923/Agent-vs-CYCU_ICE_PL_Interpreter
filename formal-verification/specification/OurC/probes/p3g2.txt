@@ -1,0 +1,10 @@
+return p0 ;
+return ( p0 ) ;
+return 1 + p0 ;
+int F() { return yy ; }
+int G() { return ( yy ) ; }
+int x ;
+return x ;
+return $ ;
+return 1 2 ;
+Done();

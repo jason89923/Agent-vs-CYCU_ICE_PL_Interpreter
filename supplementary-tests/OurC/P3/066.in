@@ -1,0 +1,11 @@
+66
+bool arr , v1 [ 6 ];
+arr // $ @ #
+ = true ; v1 true;
+v1[ 2 ] = false ;
+cout
+<< ( // if ( x )
+ v1 [ 2 ] && arr ) << 1.5 <<("Value : " ) +(false ) << "\n" ;
+Done ( 
+ ) 
+ ;

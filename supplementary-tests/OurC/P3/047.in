@@ -1,0 +1,6 @@
+47
+float s1; s1 = 1.25 ;
+float v1 ;
+cout << ( 1.5 ) << "\n" << (
+ "OK") ;
+Done();

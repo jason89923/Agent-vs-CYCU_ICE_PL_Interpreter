@@ -1,0 +1,30 @@
+121
+bool v1 // a := b
+ [ 8 ], // ok;
+ v2, v3 ;
+v1 [ 2 ] = true ; v1 ]= false ; // x ; y
+v2 = true ; // x ; y
+v3 = false;
+int a1 ;
+a1 = 14 ; // c
+string cnt , tmp, v4 ; // x ; y
+cnt = "--";
+tmp = "OK";
+v4 = "OK" ; // x ; y
+{
+ int k5 ; k5 = 0 ; while(k5 < 1 ) {a1 -- <=
+ ( a1 *= a1 )? (100.5 )>= (a1 *= a1 ) :
+v2 ; k5 ++ ; }}
+& false;
+{int x, val ,a2 ; x = // x+y
+ 18; val = 12 ; a2 = 18 ;if ( ! v1 [ 2 ])cout << ( .5 ) << (0.5 <= 35 ) <<( v3)
+<<(
+ val + a1
+ ) % // a := b
+ 7 // TODO
+ ; else cout << ( v2 && false ? '#' : '#' ) <<(v4 += '#') <<(4 ) + ( 33 ) <<( x - a1) ; } // x ; y
+// c
+if cout << - 30 << "\n";
+Done ( 
+ ) 
+ ;cout << 

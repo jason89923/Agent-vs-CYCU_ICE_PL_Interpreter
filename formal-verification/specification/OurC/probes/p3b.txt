@@ -1,0 +1,18 @@
+float f ; f = 1.5 ;
+cout << f ;
+cout << f << "x" ;
+cout << 2.25 << "y" << 1 ;
+cout << ( f > 1 ? f : 2.0 ) << "z" ;
+cout << f + 1 << "w" ;
+string s ; s = "a" + f ; cout << s << "v" ;
+s = "a" + 1.0 / 3 ; cout << s << "v" ;
+s = 1.0 / 3 + "a" ; cout << s << "v" ;
+Done();
+#####
+int i ; int a[3] ; char c ; bool b ; string s ; float f ;
+cout << a[0] << "\n" ;
+c = c ; cout << "[" << c << "]" ;
+s = s + "x" ; cout << s ;
+i = i + 1 ; cout << i ;
+f = f + 1 ; cout << f ;
+Done();

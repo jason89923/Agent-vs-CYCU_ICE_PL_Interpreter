@@ -1,0 +1,71 @@
+40
+int // TODO
+ a2[ 5] ;
+
+a2[ 0 ] = 17 ;
+char c1 , Sum [10], v1; c1 = ' ' ;
+
+Sum [ 0] = ' ' ;
+Sum[ 1 ]= '7';
+v1 = '#' ;
+char arr, x;
+arr = '7' ; // x ; y
+x = 'a' ;
+
+float Fn2(int
+ p0 ) {cout <<( (39 ) << 3 )<< 34
+ - - 7. << ( false ? p0 : p0)% 7 << p0;bool v3 [ 6 ] ; v3 [ 0] = false ; v3 [
+ 1 ] = true ;v3 // 123
+ [2 ] = false ; v3 [
+ 3 ]
+ = false ; v3[ 4 ] = false ; v3[ 5
+ ] = false ; return 2.5 - // cout << x
+ 26 -( // if ( x )
+ a2[
+ 3 ]- p0 );} // x ; y
+int a1 [5 ] , g4 ,g5 ; // x ; y
+a1 [ 0 ]= 39;
+a1 [ 1] = 31 ; // c
+a1 [ 2] = 40; a1 [ 3 ] = 23 ;
+a1 [ 4 ] = 33 ;
+
+g4 = 21 ; // x ; y
+g5 = 9 ;
+v1 ;
+2.5 + hello135 ;
+char Fn6( ) {c1 = Sum [ 0 ] = Sum [ 3 ] ; return c1; }
+ ] )) ;
+float val ;
+val = 10.5 ; // c
+( 0.5)< g5 -- % 7 ;
+
+char g8[ 6] ; // x ; y
+g8 [0] = 'z' ; // c
+g8 [ 1] // hello
+g8 [ 4] = '7' ; // x ; y
+g8[ 5 ] = 'z' ;
+
+char Fn9 (int & // 123
+val0 ,string x1, char x2 ) { string _u [5 ] , c1 ; _u [0]= "--" ; _u
+ [ 1 ]= "x\n" ;
+ _u[ 2 ] =
+ " " ; _u [ 3 ] = "OK";_u [ 4] = "OK" ; c1 = "hi" ; if ( !(( false)) )
+ return
+ v1 = Fn6 () ; return x2 ;} // x ; y
+{cout << val ++ << 'Q' << false << "\n" ; ; }string Show(void ) {
+ a2 [ 4] %= 3 ; ( 29 - g4 ) % 8 + // cout << x
+ ( a1[ 4 ]+ 7
+ - g5 ) ; return "--"; // cout << x
+ }
+;
+Show( + Undef ) ;
+ListFunction ( "Fn6");
+bool H1 ( int val0 ,string p1 , bool arr2) ; // c
+ListFunction( "Fn2" ) ;
+
+ListFunction( "Fn6" ) ; // x ; y
+ListFunction( "Fn9" ) ;
+ListFunction( "Show" ) ;
+Done ( 
+ ) 
+ ;

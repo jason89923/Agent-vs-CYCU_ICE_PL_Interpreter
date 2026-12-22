@@ -1,0 +1,15 @@
+81
+float x , v1 , b1[ 5 ] ;
+v1 = 7. ;
+b1[ 0 ] = 2.5; // c
+b1 [ 2] = 0.2;
+b1 // hello
+ [ 3] = 0.2; b1 [4 ]= 0.5 ;
+
+bool Sum, _u;
+
+_u = false ;
+// x ; y
+int = 12;
+{ if(6 > b1
+ [4 - 1 ] - 10.5 )cout << " " + v1 +( _u ? "Value : " : "a b" ) ;} Done();

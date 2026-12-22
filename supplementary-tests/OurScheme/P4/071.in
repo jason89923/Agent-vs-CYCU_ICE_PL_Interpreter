@@ -1,0 +1,2 @@
+71
+(cond ((>= (write 3) 100) string>? ) (else let ))

@@ -1,0 +1,2 @@
+90
+(define s "\q'" ) (define s (string>? (write s) "tab here\""))

@@ -1,0 +1,3 @@
+111
+(define b '(4 )) ; c
+(cond ((cond ((cond (#f ()) (else (write #f))) b) ((< (string>? "\"" "'\\n\q") 3) (<= ) ) ) (* 7 2 7 595.26617)) )

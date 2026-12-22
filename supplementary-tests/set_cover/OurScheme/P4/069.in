@@ -1,0 +1,3 @@
+69
+(define a 2.5)
+(define b (cond ((write a) () )))

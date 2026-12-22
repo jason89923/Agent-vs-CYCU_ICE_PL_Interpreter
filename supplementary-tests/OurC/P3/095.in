@@ -1,0 +1,18 @@
+95
+bool _u // ok;
+ , z [ 8 ] ,v6 ;
+_u [ 0 ] 3] = false ; // c
+z [4] = true ;
+v6 = true; // c
+int v7;
+v7 = 2; // x ; y
+float c1 ;
+c1 = 100.5;
+
+if { // a := b
+ int k11 ; k11 = 0 ; while ( k11 < 4 ) { cout <<
+8 << (3.0 ) << ( v7 > 38
+ ? true
+ ? '#' : 'z' : z [ 4 ] ? ' ' : ' ') << "\n"; c1 = c1;k11 ++; }} else v7 +, v12 // TODO
+ ;
+Done();

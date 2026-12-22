@@ -1,0 +1,85 @@
+Our-C running ...
+> Definition of f1 entered ...
+> Statement executed ...
+> Definition of a2 entered ...
+> Statement executed ...
+> Line 1 : unexpected token ')'
+> Definition of Fn2() entered ...
+> Fn2()
+Statement executed ...
+> Definition of G() entered ...
+> Line 1 : unexpected token '('
+> 36#
+Q100.500
+18
+36#
+Q100.500
+18
+Statement executed ...
+> Definition of Fn14() entered ...
+> Line 1 : unrecognized token with first char '.'
+> Definition of Calc() entered ...
+> Definition of Fn16() entered ...
+> Q 37
+Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> float Calc( int & p0 ) {
+  int c1 ;
+  c1 = 9 ;
+}
+Statement executed ...
+> void Fn14( char p0, bool p1 ) {
+  int k15 ;
+  k15 = 0 ;
+  do {
+    if ( ( p1 ? 10.5 : .5 ) <= 39 - .5 )
+      a2 = a2 * ( a2 * 23 ) - a2 ;
+    else
+      cout << 100.5 << a2 * a2 - a2 / 1 << 2.5 + ( 13 ) << 0.5 ;
+    k15++ ;
+  }
+  while ( k15 < 1 ) ;
+}
+Statement executed ...
+> char Fn16() {
+  string c1, _u, Sum[ 6 ] ;
+  c1 = "a b" ;
+  _u = "\n" ;
+  Sum[ 0 ] = "x\n" ;
+  Sum[ 1 ] = "OK" ;
+  Sum[ 2 ] = "--" ;
+  Sum[ 3 ] = "OK" ;
+  Sum[ 4 ] = "\n" ;
+  Sum[ 5 ] = "Value : " ;
+  if ( true )
+    G() ;
+  else
+    cout << ( Sum[ 4 - 1 ] += false ) << ( false ? 1.5 : .5 ) << 10.5 / 2.0 / 2.0 << "\n" ;
+  int v17[ 5 ], Sum[ 6 ] ;
+  v17[ 0 ] = 17 ;
+  v17[ 1 ] = 8 ;
+  v17[ 2 ] = 39 ;
+  v17[ 3 ] = 36 ;
+  v17[ 4 ] = 22 ;
+  Sum[ 0 ] = 28 ;
+  Sum[ 1 ] = 31 ;
+  Sum[ 2 ] = 28 ;
+  Sum[ 3 ] = 1 ;
+  Sum[ 4 ] = 39 ;
+  Sum[ 5 ] = 28 ;
+  return ' ' ;
+}
+Statement executed ...
+> char Fn2() {
+  int k6 ;
+  k6 = 0 ;
+  do {
+    f1 = true ? "hi" : "x\n" + "Value : " ;
+    Fn2() ;
+    k6++ ;
+  }
+  while ( k6 < 1 ) ;
+}
+Statement executed ...
+> Our-C exited ...

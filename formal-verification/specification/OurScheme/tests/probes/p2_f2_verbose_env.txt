@@ -1,0 +1,15 @@
+1
+(verbose nil)
+(define a 1)
+(define (f) a)
+(clean-environment)
+(verbose?)
+(verbose #t)
+(define a 2)
+(eval '(define b 3))
+(begin (verbose nil) (verbose?))
+(eval '(define c 4))
+c
+(verbose 1)
+(clean-environment)
+a

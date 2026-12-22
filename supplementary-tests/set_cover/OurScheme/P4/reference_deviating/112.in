@@ -1,0 +1,5 @@
+112
+(define b 1 ) ; c
+(define (fact n) (if (<= n 0) 1 (fact (- n 1))))
+(define c (+ +26 924.1516 100))
+lambda (q) (fact (cond (1 b c) (else "a b()9tab here")))) (> 5 +026))

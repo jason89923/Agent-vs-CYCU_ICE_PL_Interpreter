@@ -1,0 +1,858 @@
+Our-C running ...
+> Definition of arr entered ...
+Definition of c1 entered ...
+> Statement executed ...
+> Statement executed ...
+> Definition of v1 entered ...
+> Statement executed ...
+> Definition of v2 entered ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Definition of Sum entered ...
+> Statement executed ...
+> Definition of v3 entered ...
+> Statement executed ...
+> Definition of Fn4() entered ...
+> Line 4 : unexpected token '0'
+> Line 1 : unexpected token ','
+> Statement executed ...
+> Statement executed ...
+> Line 1 : undefined identifier 'k9'
+> Line 2 : undefined identifier 'chArray1'
+> Statement executed ...
+> Definition of a2 entered ...
+> Statement executed ...
+> Line 3 : unexpected token ')'
+> Definition of AddTwo() entered ...
+> Line 6 : undefined identifier 'k19'
+> truehifalsez2false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truehifalsez-2.5z3false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truehifalsez-2.5z-2.5z4false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truehifalsez-2.5z-2.5z-2.5z5false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz6false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z7false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z8false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z9false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz10false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z11false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z12false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z13false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz14false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z15false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z16false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z17false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz18false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z19false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z20false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z21false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz22false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz23false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z24false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z25false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z-2.5z26false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz27false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z28false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z29false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z30false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz31false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z32false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z33false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z34false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz35false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z36false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z37false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z38false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz39false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z40false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z41false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z42false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz43false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz44false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z45false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z46false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z-2.5z47false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz48false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z49false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z50false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z51false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz52false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z53false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z54false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z55false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz56false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z57false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z58false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z59false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz60false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z61false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z62false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z63false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz64false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz65false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z66false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z67false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z-2.5z68false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz69false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z70false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z71false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z72false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz73false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z74false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z75false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z76false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz77false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z78false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z79false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z80false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz81false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z82false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z83false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z84false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz85false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz86false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z87false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z88false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bzz-2.5z-2.5z-2.5z89false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz90false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z91false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z92false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z93false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz94false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z95false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z96false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z97false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz98false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z99false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z100false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z101false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz102false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z103false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z104false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz-2.5z-2.5z-2.5z105false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+truea bz106false
+8.500
+7.500
+true7.500
+false
+true7.500
+false
+Statement executed ...
+> Line 1 : undefined identifier 'k24'
+> Line 1 : unexpected token '<'
+> Line 1 : unexpected token ')'
+> Statement executed ...
+> Line 1 : unexpected token '}'
+> Definition of Fn26() entered ...
+> Definition of Fn28() entered ...
+> Line 1 : undefined identifier 'qq'
+> Definition of Fn30() entered ...
+> Statement executed ...
+> Line 1 : unrecognized token with first char '@'
+> Line 2 : unexpected token '<'
+> Line 1 : undefined identifier 'k38'
+> Line 1 : unexpected token ';'
+> Statement executed ...
+> Statement executed ...
+> float Fn26() {
+  {
+  }
+  {
+    int k27 ;
+    k27 = 0 ;
+    while ( k27 < 3 ) {
+      {
+      }
+      k27++ ;
+    }
+  }
+  if ( ( 8 > 3.0 ) )
+    v2[ 3 ] = 2.5 ;
+  v1 * v1 > --v2[ 3 ] ? 'a' : v1 > 1.5 ? true ? 'a' : '#' : ' ' ;
+  return ( v1 ) + - 0.2 ;
+}
+Statement executed ...
+> int Fn28( int p0, float p1 ) {
+  AddTwo( Fn26(), false ) ;
+  bool a2, v29, s1[ 10 ] ;
+  a2 = true ;
+  v29 = false ;
+  s1[ 0 ] = false ;
+  s1[ 1 ] = false ;
+  s1[ 2 ] = true ;
+  s1[ 3 ] = false ;
+  s1[ 4 ] = false ;
+  s1[ 5 ] = false ;
+  s1[ 6 ] = true ;
+  s1[ 7 ] = false ;
+  s1[ 8 ] = false ;
+  s1[ 9 ] = false ;
+  AddTwo( - 1.5, ! false ) ;
+  return v1 >> 1 ;
+}
+Statement executed ...
+> bool Fn30( void ) {
+  {
+  }
+  {
+    v3 += ( false ? 30 : 21 ) / 1 ;
+    char v31, v32[ 6 ], v33 ;
+    v31 = ' ' ;
+    v32[ 0 ] = '#' ;
+    v32[ 1 ] = '7' ;
+    v32[ 2 ] = '#' ;
+    v32[ 3 ] = 'a' ;
+    v32[ 4 ] = '#' ;
+    v32[ 5 ] = '7' ;
+    v33 = 'z' ;
+  }
+  v3 += ( 3.0 ) ;
+  int v34 ;
+  v34 = 13 ;
+  return arr || ( Sum ? true : false ) ;
+}
+Statement executed ...
+> float Fn4( string p0, char & p1, bool & p2 ) {
+  {
+    if ( ! false )
+      p1 = 'Q' ;
+    else
+      p0 ;
+    if ( c1 && false ? 6 == v1 : ! ( false ) )
+      p1 = '7' ;
+  }
+  return ( 1.5, v2[ 5 ] ) + ( false ? 100.5 : 0.2 ) ;
+}
+Statement executed ...
+> Our-C exited ...

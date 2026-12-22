@@ -1,0 +1,6 @@
+1
+(define mylam lambda)
+((mylam (x) x) 3)
+(define myif if)
+(myif #t 1 2)
+(exit)

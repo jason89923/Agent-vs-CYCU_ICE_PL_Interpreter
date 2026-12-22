@@ -1,0 +1,2 @@
+58
+(define lst (eval '(clean-environment)))

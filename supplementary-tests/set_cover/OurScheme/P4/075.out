@@ -1,0 +1,16 @@
+Welcome to OurScheme!
+
+> a defined
+
+> 171.954ERROR (no return value) : ( if
+  ( =
+    a
+    ( write
+      171.954
+    )
+  )
+  eqv?
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

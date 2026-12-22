@@ -1,0 +1,7 @@
+75
+abc := 7 ;
+abc := abc * (58 * 46) * abc - abc ;
+ ( - 0.5 )+ abc
+ * abc ;
+
+quit

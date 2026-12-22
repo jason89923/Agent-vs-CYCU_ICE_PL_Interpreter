@@ -1,0 +1,20 @@
+111
+char b1 , v1 , v2 ;
+b1 = '7' ;
+bool v4 ;
+
+v4 = true ; { int k5 ; k5
+ = 0 ;do { { int k6 ; k6 = 0 ;while (k6 < 3 ) { { float _u,v7 ; _u = 0.2 ; v7 = .5 ; cout << ( 100.5
++ 0.5 )* (13 ) << "\n" ; 38
+ >= 1 *
+ 36 ? ( // note
+ 1.25 ) >= ++ _u :
+ 14 >= 7. || // x+y
+v4 && true; }v2 = b1 ;v4 =( false )
+ || true ;k6 ++ ; } } cout // ok;
+<< ( "\n" // note
+ ) << ( "--" + v4)<< // a := b
+ + (v4 ? 22 : // cout << x
+ 23)<< "\n";
+ k5 ++ ;} while (k5 < 2 ) ;}
+Done();

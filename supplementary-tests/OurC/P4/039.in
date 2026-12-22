@@ -1,0 +1,58 @@
+39
+float s1[10], cnt ;
+s1[0 ] = 100.5 ; s1 [1 ] // hello
+= 0.2 ;
+s1[ 2 ] = 0.2 ; s1 [3 ] = 0.5 ;
+s1 [8 ] = 0.5; // x ; y
+s1 [ 9 ] = 2.5;
+cnt = 2.5;
+float b1, v1 ; b1 = 10.5 ;
+ = 3 ; tmp = 21 ; cnt = 27 ;}
+ k2 ++ ; } }
+ListAllVariables () ; // x ; y
+int g4 [ // $ @ #
+ 8] ,a2 [10 ], v5[5 ] ;
+
+g4 [0 ]= 38; // x ; y
+g4 [1 ]= 2 ; g4 [2a2[ 2]= 1 ; // x ; y
+a2[3 ] = 15 ;
+
+ 7]= 10; // x ; y
+a2[ 8] = 29 ;
+a2[ 9 ] = 21 ;
+
+v5 // end
+ [ 0 ]= 22;
+v5 [ 1 // a := b
+ ] = 26 ; // c
+v5[2 ]= 3 ;
+v5 [ 3]= 9;
+ ) if ((v5 // cout << x
+[ k8 ] == g4 [ 4 - 1 ] ) ) 100.5 + s1 [ k8 ] * 1.25 - 35 / 5 ; k8 ++ // x+y
+;} // x+y
+ }
+; // x ; y
+int Fn9(
+ ) { char x [ 5 ] , Sum[ 5 ] ;x[0]= 'Q' ;x [ 1 ] = 'z' ; x [2
+ ]=
+ 'a' ; x[ 3]= '7'; x [4 ] = '#' ;Sum [0 ] = 'Q';Sum [1] = '#' ; Sum[
+ 2 ] = '#';Sum [
+ 3 ]= 'a' ; Sum [ 4] = 'z'; return -- v5 [ 2 ] / 5 ;}
+! false ; // c
+if (true && false && (false))cnt = *( v5 [ 4 - 1 ] / 5 );
+bool // $ @ #
+ Show() {int k12 ; k12 = 0; do{ v1 ++ ;! ( 7 - // ok;
+ b1 >= ( false ? .5 : cnt
+ ) ) ;Fn9 () ; k12 ++ ;} while (k12 < 1 // if ( x )
+ ) ;} char Fn13 ( char p0 ,float p1 , bool // 123
+ p2) {
+ int k15 ; k15 = 0; do{bool c1 ; c1 = false // if ( x )
+ ;} while(k15 <
+4 );} if( !(false && true) ) { int k16 ;k16 = 0; do{
+ { cout << 11 << ++ a2 [ 9
+]<< 1.25 * 10.5 - ++ v5[k16 // TODO
+] << "\n" ; } Fn9( ); if ( true ) ;k16 ++;} while ( k16 < 2 ); } // x ; y
+cout
+ << ' ' << <;
+ListFunction( "Show" ) ;
+Done ( ) ;

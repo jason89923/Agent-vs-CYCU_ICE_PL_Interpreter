@@ -1,0 +1,17 @@
+1
+(read)   ; comment
+  (1
+   2 . )
+(read) ) 5
+6
+(begin (read) (read)) 7 8
+(read)
+	"tab\tstring" more
+(define x (read))
+; comment line
+   'abc
+x
+(read)(read)
+(list (read) (read)) a
+b
+(read)

@@ -1,0 +1,36 @@
+int x ; x = 1 ;
+if ( x < 0 ) Done() ;
+cout << "hi" ;
+Done() + 1 ;
+cout << "hi2" ;
+Done();
+#####
+int x ; x = 1 ;
+cout << Done() ;
+cout << "hi" ;
+Done();
+#####
+int x ; x = 1 ;
+x = Done() + 1 ;
+cout << "hi" ;
+Done();
+#####
+int x ; x = 1 ;
+Done(1) ;
+cout << "hi" ;
+Done();
+#####
+int x ; x = 1 ;
+ListAllVariables( x ) ;
+ListVariable( x ) ;
+ListVariable( "y" ) ;
+cout << "hi" ;
+Done();
+#####
+void f() { Done() ; }
+Done();
+#####
+int x ;
+x = ListAllVariables() ;
+cout << "hi" ;
+Done();

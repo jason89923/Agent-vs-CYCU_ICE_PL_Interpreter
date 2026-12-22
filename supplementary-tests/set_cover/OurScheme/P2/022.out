@@ -1,0 +1,11 @@
+Welcome to OurScheme!
+
+> ERROR (unbound condition) : ( if
+  nil
+  1
+)
+
+> 99999999999.000
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

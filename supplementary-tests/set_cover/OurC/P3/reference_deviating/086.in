@@ -1,0 +1,17 @@
+86
+;
+float // ok;
+ y , val // x+y
+ ; y = 0.2 ;
+
+val = 0.2 ;
+{ int k4 ; k4 = 0 ; do {if ( 30 ==
+ 0 ) { // hello
+ int k5;
+ k5 = 0;
+ while (k5 < 3 ) {36 ; 17
+ <= 4 && 10.5 < 30 || false ; }}else cout << val << "\n"; k4 ++ ; } while( k4 < 4 );}
+ListVariable; // x ; y
+Done ( 
+ ) 
+ ;cout 

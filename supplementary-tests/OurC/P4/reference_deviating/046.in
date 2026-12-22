@@ -1,0 +1,60 @@
+46
+float v1 ;
+v1 = 7.; char f1 ,v2 , y ; // x ; y
+f1 = '#' ;
+v2 = ' ';
+y = 'z';
+int s1;
+s1 = 20 ;
+string Fn3 ( float val0 ) { char cnt , v4
+ ; cnt = '7' // TODO
+ ;v4 = '#' ; return " " + ( 30 < s1
+ ) ; }
+if(false ) {int k5 ;k5 = 0; do {( ( // if ( x )
+ } while ( k8 < 2 ) ; } k6 ++; }} // c
+bool Fn9(void){ int s1
+ ; s1 = 36; y; s1 + 23 != 1.25 && ( s1 == s1 && ! (false
+ ) ) ; bool arr [ 10];arr [ 0 ] = false ;arr[ 1 ]
+ = true; arr[ 2 ] // ok;
+ = true ; arr [3]= false ;arr [ 4] = false;arr[ 5 ]= true; arr [ 6 ] = false;arr [ 7 ] = true ; arr [ 8 ] = false ; arr [
+ 9 ]= true ;return
+ ! (false );}
+ ( 26 %
+ 9) ; // x ; y
+float Fn15( ) { if ( false ) cout << Fn3( 10.5) << ( "x\n" ) + Fn3(1.25 )<< "\n" ; if (
+ (34 > 22 ) ) return( 1.5 + v1 ) ;return v1 = ( 0.5
+ ) ; } // x ; y
+if ( Fn9( ))
+ else( s1 + s1) / 1 ; cout << ( "\n" ` )+ true << "\n" ;
+y;
+cout << 'a'
+ <<
+( false) ;
+string tmp ;
+tmp = "\n" ; // c
+string AddTwo ( bool & p0 ,float p1 , float &
+ p2) {string v17; s1[ 1 ] = "x\n" ; s1 [ 2 ] =
+ "\n" ; // if ( x )
+ s1[3 ] = "a b" ; s1[ 4] = "a b" ; s1 [
+ 5 ] = " "; cout << 100.5 << // x+y
+ "\n" ; return (24 + y) ;}
+{ string Sum , _u [ 10 ] ,v18 ;Sum = "a b";_u [ 0 ] = "a b";_u [ 1 ] = // if ( x )
+ "--" ;_u [ ] = " ";_u [
+ }}
+<= ( true ? 6 : s1 ) ; // x ; y
+; false,;
+void AddTwo(char p0 , string p1 ){string arr [10 ]; arr [ 0 ] =
+ "a b" ;
+ arr [1]= "Value : " ; arr[2] = "Value : " ; arr // a := b
+;
+}ListFunction ( "Fn15" ) ;
+
+cout << undefinedVar ;
+tmp += + ( 28 ) / 4 ;
+string Calc (string & p0 // ok;
+ , bool p1, string p2 ) if( 11 * 40 >= // $ @ #
+Fn15 ( ) ) cout << (( false)) // ok;
+ << "\n"; // x ; y
+ListFunction( "Fn3" ) ;
+ListFunction( "Fn9" ) ;
+Done();

@@ -1,0 +1,76 @@
+52
+bool x; // x ; y
+x = false ;
+
+float v1 ,s1 [ 10 ] ;
+v1 = 0.5 ;
+s1 [ 0 ]= // a := b
+1.5 ;
+s1[ 1] = 0.2 ;
+s1 [ 2]= 0.2 ;
+s1[3 ] = 0.2; // c
+s1 [ 4 ] = 10.5 ; // x ; y
+s1 [ 5 ]= 100.5 ; s1 [ 6] = 2.5 ; // x ; y
+s1[ 7] = 3.0; // x ; y
+s1 [8 ]= 0.5 ; // c
+s1[9 // hello
+ ]= 3.0 ; // c
+char Fn2 (char & p0 )
+ { float y; y = 2.5 ;int s1[ 8] ; s1 [ 0] // if ( x )
+= 3; s1 [ 1 ]= // TODO
+ 6;; s1 [
+ 6 ] = 23 ; s1 [7 ] = 25; return p0 ; }
+cout <<( "OK" )+ (5 >= 1.25 )<< 'Q' <<(3 << 1 )<< ) - (27 << 2 ) << "\n" ;
+void F () {'#';}
+cout << ( ! (x )? '7' : 'z' )<< (20 == v1 ? 36 / 5 : 1 / 8
+ ) << 'Q' <<( 30 + 15 != 9 / 4
+ ) ; // x ; y
+if( ( true, 10 // a := b
+ ) > 30 - 39)v1 = ( true ? 24 - 2.5 : ++ s1 [4 - 1] ) +( true ? - 20 : 35 );
+float Fn3 ( // TODO
+void ) {int k4; // ok;
+ k4 = 0 ; do { F(
+ ) ; cout << ( // ok;
+ 37 + 34 != (23)) << 'Q' + " " + // hello
+ 1 * 19 << s1[k4]<<(38
+ != 0.5 ? .5 : s1 [k4] - 20 ) ; ( x = 13 == 17 )? "\n" :
+ ( " "); k4 ++ ;} while (k4 < 2); }{ int k5 ; k5 = 0;while (k5 < 2) { { int k6 ; k6 = // cout << x
+0; do { { float _u // a := b
+ , // cout << x
+ c1 [10] ;_u // end
+ = 3.0; c1 [0] = 1.25 ;c1 [1] =
+ .5 ;c1 [2]= 0.5 ;c1[ 3 ]
+ = 7. ; c1 [ 4] = .5 ; c1 [ 5 ] = 1.25 ; c1 [6] = 100.5 ; c1[ 7 ] = 0.2; c1[ 8 ] = .5; c1[ 9] = 0.2 ; int v7; v7 = 31 ; x = x;} ( 11 // a := b
+ ); k6 ++ ;} while (k6 < 4 ) ;} k5 ++; } } cout << '#' << (( 1.5 // a := b
+ , 14) <= s1[1 ] / 2.0) << !
+ false ; x = (6 << 1 ) <(v1 * s1[ 2 ] ) ;
+s1 [2] = 33 / 1 ;
+string Fn8(
+ float x0 [ 10 ] ,string p1 , int p2 ) ++ ; }} // c
+(true && true) && ( x = 25 > s1 // cout << x
+[ 8 ] ) ;
+float tmp;
+ v13 [ 3]= '7' ; v13 [4 ]= '#'; v13[5 ] = ' ' ;Fn3 ();}k12 ++ // hello
+; }while (k12 // if ( x )
+ < 5 ) ; } // c
+{bool s1;s1 = false // a := b
+ ; }
+
+{} // x ; y
+x = 32 - 21 - 8 <= (( true ? x : x ) ? 37 : false ? 0 : 38 ) ;
+
+char Fn14 ( char & p0){ { } int
+ _u ;_u = 1; if (true ) // cout << x
+return '#' ;return p0
+ = p0 = 'Q' ; }
+float Fn16( int & p0
+ ) { int k21;
+ k21 = 0 ;while (k21 < 2 ){char _u ,v22 , v23[ 5 ] ; _u = '7' ; v22
+ = 'z' ; v23 [ 0 ] = 'a' ;v23 [ 1 ] = '#' ; v23 [
+ 2 ] = '7'; v23[ 3 ] = 'Q' ;v23 [4] = 'z' ;}}ListVariable ("tmp" ) ; // x ; y
+ListFunction( "F" ) ; // x ; y
+ListFunction( "Fn14" ) ;
+ListFunction( "Fn16" ) ;
+ListFunction( "Fn2" ) ;
+ListFunction( "Fn3" ) ;
+Done ( ) ;

@@ -1,0 +1,24 @@
+int Sq( int n ) { return n * n ; }
+cout << Sq( 7 ) << "\n" ;
+void P( int a[ 3 ] ) { a[ 0 ] = 9 ; }
+int arr[ 3 ] ;
+P( arr ) ;
+cout << arr[ 0 ] << "\n" ;
+void R( int & r ) { r = r * 2 ; }
+int v ; v = 4 ; R( v ) ; cout << v << "\n" ;
+R( arr[ 0 ] ) ; cout << arr[ 0 ] << "\n" ;
+void V() { cout << "in V\n" ; return ; cout << "not here" ; }
+V() ;
+float FF( float x ) { return x / 2 ; }
+cout << FF( 3 ) << "\n" ;
+int IF( int x ) { return x / 2.0 ; }
+cout << IF( 3 ) << "\n" ;
+string S( char c ) { return "s" + c ; }
+cout << S( 'q' ) << "\n" ;
+bool B() { return 1 > 0 ; }
+cout << B() << "\n" ;
+int Loop( int n ) { int s ; s = 0 ; while ( n > 0 ) { s += n ; n-- ; if ( s > 10 ) return s ; } return -1 ; }
+cout << Loop( 10 ) << " " << Loop( 2 ) << "\n" ;
+ListAllFunctions() ;
+ListFunction( "Loop" ) ;
+Done();

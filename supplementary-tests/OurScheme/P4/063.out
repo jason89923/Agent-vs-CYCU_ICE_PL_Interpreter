@@ -1,0 +1,13 @@
+Welcome to OurScheme!
+
+> b defined
+
+> nilERROR (no return value) : ( if
+  ( write
+    nil
+  )
+  b
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

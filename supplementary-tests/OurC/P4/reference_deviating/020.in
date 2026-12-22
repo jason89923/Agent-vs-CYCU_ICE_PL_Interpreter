@@ -1,0 +1,16 @@
+20
+; b1[ 4 ]= 0.2 ;
+string Sum , g1 [ 8], v2 ; // c
+v2 = "\n" ; bool v3 [ 8 ] ,v4;
+v3 [ 0; // c
+string H1 (int & y0 ){ int k6;k6 = 0 ;
+ while ( k6 < 2 ) {int k8 ; k8 = 0 ; while (k8 < 4 ) v2 += - 100.5 ; k8 ++ ; }} } // c
+if{g1[2 ] ; }
+bool Fn15( bool y0, // if ( x )
+ bool p1 , int & p2) { string v16 ; v16 = "OK" ; return p1 && p1 && ( true && v3 [7 ] ); }
+ val
+ [5] = 3.0;
+cout << ( v4 = 0.5 > 21)<< ( v4 ? v3 + Undef : v4) << ;
+ListFunction( "Fn15" ) ; // x ; y
+ListFunction( "H1" ) ;
+Done();

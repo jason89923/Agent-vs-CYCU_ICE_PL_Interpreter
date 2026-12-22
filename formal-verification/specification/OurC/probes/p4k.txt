@@ -1,0 +1,28 @@
+string v1 ; v1 = "V" ;
+string A( int p ) { return v1 = v1 + 28 ; }
+cout << A( 1 ) ;
+Done();
+#####
+string v1 ; v1 = "V" ;
+string A( int p ) { if ( p > 5 ) return "x" ; return v1 ; }
+A( 1 ) + "hi" ;
+cout << "ok" ;
+Done();
+#####
+int arr ; arr = 3 ;
+int F() { return arr ; }
+cout << ( 10.5 <= arr ? 33 : F() ) ;
+Done();
+#####
+float p2 ; p2 = 1.5 ;
+p2 = p2 += 3 ;
+cout << p2 ;
+Done();
+#####
+void A( float p2 ) { p2 = p2 += ( 30 ) - 6 * 9 ; cout << p2 ; }
+A( 1.5 ) ;
+Done();
+#####
+void A( int x ) { { int k ; k = 0 ; do { { int j ; j = 0 ; while ( j < 2 ) { j++ ; } } k++ ; } while ( k < 2 ) ; } cout << "done" ; }
+A( 1 ) ;
+Done();

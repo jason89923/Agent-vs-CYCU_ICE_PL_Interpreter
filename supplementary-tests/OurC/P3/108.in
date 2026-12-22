@@ -1,0 +1,23 @@
+108
+int f1 // ok;
+ ; // x ; y
+f1 = 2 ; string v1[ 10 ] , v2 ;
+v1 [ 0] = "hi" ;
+v1 [ 1 ] = "--" ;
+v1 [2 ]= "OK" ;
+v1 [ 3 ]= "x\n" ;
+"Value : " ; // x ; y
+v2 = "x\n" ; // x ; y
+char v3 , v4; // x ; y
+{ int k7 ; k7 = 0 ; while ( k7 < 4 ) {{int // TODO
+ v8 ,_u // if ( x )
+ , val ; v8 = 15; val = 29;cout <<
+ ( v2)
+ << ( 27 + val // ok;
+ , val * 40 ) << ( v1 [ // 123
+ k7 // note
+ ] += false ?
+ '7'
+ : 'a' // a := b
+ )<< "\n"; }k7 ++; }} // c
+Done();

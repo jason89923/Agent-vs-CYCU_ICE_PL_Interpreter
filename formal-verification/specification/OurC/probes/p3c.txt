@@ -1,0 +1,49 @@
+int x ; int a[3] ;
+x = $ ;
+x = 1 + ;
+x = y ;
+x = 5 / 0 ;
+cout << x ;
+x = 5 % 0 ;
+cout << 5.0 / 0 ;
+a[3] = 1 ;
+cout << "after" ;
+a[-1] = 1 ;
+cout << a[5] ;
+x = 0 ;
+while ( x < 5 ) { x++ ; cout << x ; a[x] = 1 ; }
+cin >> x ;
+Done();
+#####
+int x ;
+InputBufferAppend
+1 2 3
+EndInputBufferAppend
+cin >> x ;
+cout << x ;
+Done();
+#####
+int x ;
+ListAllVariables() ;
+ListVariable( "x" ) ;
+void F( int & y ) { y = y + 3 ; }
+ListAllFunctions() ;
+ListFunction( "F" ) ;
+Done ( ) ;
+#####
+int x ; x = 1 ;
+{ int y ; y = 2 ; Done() ; cout << y ; }
+cout << "hi" ;
+Done();
+#####
+int x ; x = 1 ;
+if ( x > 0 ) Done() ;
+cout << "hi" ;
+Done();
+#####
+int x ; x = 1 ;
+cout << Done() ;
+cout << "hi" ;
+x = Done() + 1 ;
+Done(1) ;
+Done();

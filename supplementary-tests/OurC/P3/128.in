@@ -1,0 +1,53 @@
+128
+char arr [ 8 ] , v1;
+arr[ 0 ] = 'a' ; arr [ 1] = '#' ; // c
+arr[2] = 'a' ; // c
+arr[ 7 ] = 'Q';
+v1 = '#' ;
+
+float s1;
+s1 = 0.5 ;
+bool v2 ; v2 = true ; int v3 [ 6 ] , f1,c1 ;
+v3 [2 ] = 13; // c
+v3[ 3] = // if ( x )
+ 38 ; // x ; y
+c1 = 40 ;
+s1 ? *= c1;
+// c
+int v4 ; // c
+v4 = 22 ;
+bool val ;
+val = false ;
+char y, _u ;
+y = '7' // if ( x )
+ ;
+
+@ val = v2;
+;
+char cnt ;
+bool g6 ,v7 ; g6 = false;
+v7 = false ;
+
+int a2 [5] ; // c
+a2 [0 ]= 2;
+a2 [1 ] = 8 ;
+a2[ 2] = 0 ;
+a2 [3 ] = 24 ; // x ; y
+a2 [4 ]= 40;
+{ { cout << s1 -- << 7. - 0.5 + s1 -- <<( " " // cout << x
+ ) << "\n" ; }{bool a2 ,Sum ,
+ cnt [ 5 ]; a2 = true
+;
+ Sum = true
+ [3 ] = true ;cnt [ 4]= true ; } } // c
+char Sum [ 10 ] ; // c
+Sum[ 7 ] = '7'; Sum[8] = ' ' ; Sum[ 9 ]= 'z' ;
+cout << 11 * 2.5 + s1 / 2.0 << v1
+ + ( "hi" + y )<< ( a2 [ 3
+] <= 30 &&
+ ( v7 = false ) )<<( "--" )<< "\n";
+.5 ;
+// c
+Done ( 
+ ) 
+ ;cout 

@@ -1,0 +1,3 @@
+27
+(define myCons cons)
+(myCons (cond (" x ;\\\"" (lambda ))) ) 

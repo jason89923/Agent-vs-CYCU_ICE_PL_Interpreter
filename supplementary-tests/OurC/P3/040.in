@@ -1,0 +1,7 @@
+40
+int x ;
+string s ;
+x = 7 ;
+s = "ab" ;
+cout << ( x + s ) ;
+Done();

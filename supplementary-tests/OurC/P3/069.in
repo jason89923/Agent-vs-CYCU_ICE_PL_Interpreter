@@ -1,0 +1,14 @@
+69
+hello135 = 1 ;
+int val, // note
+ v4;
+val = 8 ;
+
+v4 = 14;
+char g5 ;
+g5 = ' ';
+cout << + ( val
+ )* 0.5 << 29 / 1 *(
+ v4 % 4 ) << "\n"; // c
+string v6 [ 5] tmp= ; // x ; y
+Done();

@@ -1,0 +1,17 @@
+Our-C running ...
+> Statement executed ...
+> Line 2 : undefined identifier 'y'
+> Line 1 : unrecognized token with first char '~'
+> Line 2 : undefined identifier 'z'
+> Line 1 : undefined identifier 'g8'
+> Definition of G() entered ...
+> Line 1 : unexpected token '}'
+> void G( bool p0, bool p1, string p2 ) {
+  int k9 ;
+  k9 = 0 ;
+  while ( k9 < 11 * 6 )
+    ;
+  k9++ ;
+}
+Statement executed ...
+> Our-C exited ...

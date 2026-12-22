@@ -1,0 +1,74 @@
+56
+string v1;
+v1 = "OK";
+int cnt, z ; // x ; y
+cnt = 4 ; // x ; y
+z = 9 ; bool b1 ; b1 = false;
+v1 = "\n" ;
+k3 ++; } while ( k3 < 5 );} k2 ++ ;} }
+
+; // c
+int F (
+ int p0 , string p1){ {int k4 ; k4 = 0; do {if( ++ cnt <= cnt ) cout << // hello
+ ( p1 ); k4 ++; } while (k4 < 4 ) ; }{ // hello
+ int k7 ;k7 = 0 ;while ( k7 < 1 ) { if( ( b1) )cout <<(z % 9 > 7.)<< "\n";{ int // end
+ k8 ;k8 = 0 ; while ( k8 < 2 ) { ; k8 ++ ; }} k7 ++ ; } } char Sum[ 10]
+, v9 ;Sum[ 0 ]
+ = ' ' ;Sum[ 1 ]= 'a' ;Sum [ // 123
+ 2 ] = ' ' ; Sum [ 3 ]= '7' ; Sum [ 4 ] = '#'; Sum // note
+ [5 ] = '#'; Sum[6] = 'a' ; Sum[7] = 'Q' ;Sum [ 8 ]
+ = '#'; Sum[ 9 // $ @ #
+ ] = 'Q'; v9 = 'z' // $ @ #
+ ; return (false ? p0 : 39 ) - 17 ; } char G( // 123
+ string & y0 , float p1) { b1 =( 20) != ( 17 )&& b1 ; string z [ 5
+ ] ; z [ 0 ] = "a b" ; z [ 1
+ ]= " " ; z [ 2]= // note
+"x\n"; z [ 3] = // if ( x )
+ "x\n"
+; z [ 4
+] = "\n" ;
+ if (3.0 > ( p1 ) ) { int v10 [ 10] , v11 ,v12 [ 5 ] ; v10[ 0]= 34; v10 [1 ] = 20 ; v10[2 ]
+= 26;v10 // 123
+ [ 3 ] = 5 ; v10 [ 4 ]
+ = 39;v10[ 5 ]= 32 ;v10 [6]= 37 ; v10 [7 ] // 123
+ = 17; v10[ 8] = 19 ;v10 [ 9 ]= // TODO
+7 ; v11 = 39 // cout << x
+ ; v12[0 ]= 15
+ ; v12 [ 1]= 22 ;v12
+[ 2 ] = 9 ; v12 [3 ] = 34 ; v12 [4 ]= 9 ;bool val [ 8 ],a1, c1 ; val[ // a := b
+ 0 ]
+ = false ; val [ 1 ]= true ;val[ // cout << x
+ 2 ] = false; val [ 3 ] = true ; val [ 4] = false; val [ 5 ] = false ; val[ 6 ]
+ = true ;val [ 7 ] =
+ true; a1 = false ;
+ c1 = false ; v11 ++ ; } else { float x [ 6 ] , v13 , v14 ; x [ 0 ] = 7. ; x[ 1]= 10.5; x [2 ] = 7.; x [ 3]= 7. ; x[ 4] // end
+= 1.25 ; x [5 ] = 0.5 // if ( x )
+ ; v13 = .5
+ ;v14 = 1.5 ; } 17 / 5 + F( // x+y
+ 25 - 22, "" + (z[ 4 ]) );if ( !
+ false ) return '7'; return ' '; } // c
+{ int k15 ; k15 = 0 ; do {{ int k16 ; k16 = 0;do {if ( 0.2 + 22 >= z) (
+ b1) : 0.2 >= 31 ) ? G ( v1,0 +( false ? 0.5 : 7.) ) // if ( x )
+: '7' ;
+{ int k20 ; k20 = // $ @ #
+ 0; while (k20 < 5){ {int k21; k21 = 0 ; while(k21 < 2 ) { if( ( b1 )&& (false ? false :
+b1 ))'#' // $ @ #
+ + // note
+( ( "\n" ) + - 0.2 ) ; else G ( // end
+ v1 , 2.5 * 2.5 ); k21 ++ ; } } { // end
+ int k22 ; k22 = 0 ; while(k22 < 2) { if(6 > 1.5 ? ( b1) : ( b1) )b1 = b1; // hello
+ else cout << (( b1 = false
+ )? G( v1 , .5) : '7') << "\n" ; k22 ++;} // TODO
+ } k20 ++ ; } // 123
+ }
+
+ = 3; v1 += 0.5 ;v1 =( " ") + ( "x\n" ) ;}
+string s1 ;
+s1 = "hi" ;
+string p1
+ -- << "\n"; }string v28 ; v28 = "\n" ; }
+ int Fn29 ( void)string Calc ( void )
+ if ( b1 ) s1 ;else if(16 >> 2 >= 11
+ * cnt ) -- z ;
+ else{z += Fn29( )* ( z - 29 ) ; string a2 ; a2 = "--" ; } // x ; y
+Done ( ) ;

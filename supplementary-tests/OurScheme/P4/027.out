@@ -1,0 +1,14 @@
+Welcome to OurScheme!
+
+> zq defined
+ERROR (no return value) : ( eval
+  ( quote
+    ( define
+      zq
+      5
+    )
+  )
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

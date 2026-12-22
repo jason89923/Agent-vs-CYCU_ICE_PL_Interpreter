@@ -1,0 +1,13 @@
+84
+bool c1[8],b1, x ; // c
+= = false ;
+b1 = true;
+x = true;
+char g1 ; // x ; y
+g1 = 'Q'; char v2 ; // x ; y
+v2 = '7' ;
+if((x ? 11 : 34 ) >= (g1 , 28 ) ){ } else cout << ( true || b1 ? "\n" + 1.25 : "a b" + c1) << "--" +
+ 0.2 << 1.25 ;
+char v12 ; v16 = 1 ;
+
+Done();

@@ -1,0 +1,75 @@
+Our-C running ...
+> Definition of v1 entered ...
+Definition of a1 entered ...
+> Statement executed ...
+> Definition of arr entered ...
+> Statement executed ...
+> Definition of v2 entered ...
+> Statement executed ...
+> Definition of x entered ...
+> Statement executed ...
+> Line 1 : undefined identifier 'hello135'
+> Definition of v3 entered ...
+Definition of _u entered ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Line 1 : undefined identifier 'k4'
+>
+-3.03.000
+
+-3.0a b
+-3.0z
+
+-3.0-3.03.000
+
+-3.0-3.0a b
+-3.0-3.0z
+
+-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0a b
+-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0z
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.03.000
+
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0a b
+-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0-3.0z
+Statement executed ...
+> Line 2 : undefined identifier 'hello135'
+> Line 1 : unexpected token '4'
+> Our-C exited ...

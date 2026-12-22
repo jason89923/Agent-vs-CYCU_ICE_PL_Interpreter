@@ -1,0 +1,25 @@
+107
+int v1 , v2 // hello
+ ;
+v1 = 27 ; // c
+float x ;
+x = 3.0;
+
+float s1 ,a1 ;
+s1 = 100.5 ; a1 = 3.0 ;
+float v3 , g4 [ 8 // cout << x
+ ] ; // c
+g4 g4 [4 ] = 1.5;
+
+g4 [5] = 1.25 ;
+ int k5 ; k5 = 0
+ ; while {; // TODO
+ {int k6 ; k6 = 0 ; while( k6 < 4) {{ v2 = g4 [
+ 5]; cout << (12)<< 'Q' << "OK" + "OK" <<( a1 += 11 )<< "\n" ; + 28 + (false ? s1 : s1 )
+ < ( v1 *= v1 / 1); }
+ k6 ++;
+ } } k5 ++; }}
+ifg11 = 2 + 7 + == 25 ;
+Done ( 
+ ) 
+ ;cout 

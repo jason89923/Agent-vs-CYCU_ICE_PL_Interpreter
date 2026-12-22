@@ -1,0 +1,3 @@
+79
+(define a 10)
+(define b a) (define x1 (< (write 0) b) )

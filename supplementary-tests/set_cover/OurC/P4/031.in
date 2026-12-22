@@ -1,0 +1,42 @@
+31
+int _u [ 8 ] ; // c
+_u [ 0 ]= 37;
+_u[ 1]= 38 ;
+_u [ 2 ] = 5 ;
+_u [3 ]= 20 ;
+_u [ 4 ]= 23 ;
+
+_u [ 7] = 25; // c
+string v1 [ 5 ] , // a := b
+ g2, v3 ; // c
+v1 [ 0 ] = "Value : "; v1 [ 1 ] = "x\n";
+v1[2]= "OK" ; // x ; y
+ : '#' ) + ( v1 [ 4 - 1 ]= "OK" ) << "\n" ;
+if (_u [ 4 ] * _u
+ [4 ]<= 0.5 + _u [ 1 ])'7' ; else _u [4 - 1 ] /= 7 ; { int k4 ; k4 = 0 ; do { {int k5
+ ; k5 // x+y
+ = 0 ; // end
+ while( // note
+ k5 < 1) {0.2 ;
+ cout << true << 7. // hello
+ + " " +( g2 = "--" ) // hello
+ <<( // hello
+ (" ") , _u [ k5]-
+ _u [4 ] ) << g2 ; _u [k5] /= 7 ;
+ k5 ++ ;}}k4 ++ ;} while(k4 < 4 ) // hello
+ ; }
+v3 = (" " + "hi" ) ;
+$ ;
+void Fn6() // x+y
+ { int k8; k8 = 0; while (k8 <
+ 2) { ; k8 ++ ; }}ListAllFunctions( ) ;
+string Fn12 ( void ){char v13 , val,
+_u ;v13 = 'a' ; val = '7'; _u = 'a' ;if( ( false)
+ ){ int k14;k14 = 0; while( // a := b
+ k14 < 1 ) {Fn6 () ;cout < "\n";"x\n" ;k14 ++ ; } } else if(
+ false ) v13 = 'Q' // ok;
+ ; return "\n" ;} { 'a'
+ ; } hello135 = 1;
+if ( true) else Fn6 ( );
+ListFunction( "Fn6" ) ;
+Done ( ) ;

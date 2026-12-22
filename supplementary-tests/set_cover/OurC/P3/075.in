@@ -1,0 +1,14 @@
+75
+;
+int v2 ;
+
+v2 = 15 ;
+bool a1 ; // c
+{if ( true ) (40 + v2 ) + ( "Value : " ) ;else { int k6 ;k6 =
+ 0; // x+y
+ do{ // 123
+ true << + v2 << "\n" ; k6 ++ ;} while (
+ k6 < 4 ) ;} }
+Done ( 
+ ) 
+ ;cout << 10 

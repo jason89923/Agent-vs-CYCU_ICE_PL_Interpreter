@@ -1,0 +1,2 @@
+85
+(string-append (cond (>= (display-string "\\\"\ \'")) ) "")

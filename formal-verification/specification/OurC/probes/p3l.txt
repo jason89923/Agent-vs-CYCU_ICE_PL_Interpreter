@@ -1,0 +1,9 @@
+int x, i, j ;
+i = 1 ; cout << ( i++ + ++i ) + i ; cout << " " << i << "\n" ;
+i = 1 ; cout << ( i++ + ++i , i ) ; cout << " " << i << "\n" ;
+i = 1 ; j = ( i++ + i ) ; cout << j << " " << i << "\n" ;
+i = 1 ; j = i-- + i ; cout << j << " " << i << "\n" ;
+i = 1 ; j = i++ + ( i = 10 ) ; cout << j << " " << i << "\n" ;
+i = 1 ; j = i++ > 0 ? i : 100 ; cout << j << " " << i << "\n" ;
+i = 1 ; j = i++ + i++ ; cout << j << " " << i << "\n" ;
+Done();

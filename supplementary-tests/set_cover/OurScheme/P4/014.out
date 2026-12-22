@@ -1,0 +1,11 @@
+Welcome to OurScheme!
+
+> ERROR (SET! format) : ( set!
+  car
+  ( quote
+    x
+  )
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

@@ -1,0 +1,2 @@
+42
+(cons - (if (write ()) lst )) 

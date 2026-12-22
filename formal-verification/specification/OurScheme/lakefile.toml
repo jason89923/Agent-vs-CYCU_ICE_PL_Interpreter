@@ -1,0 +1,10 @@
+name = "ourscheme_spec"
+version = "1.0.0"
+defaultTargets = ["ourscheme_spec"]
+
+[[lean_lib]]
+name = "OurScheme"
+
+[[lean_exe]]
+name = "ourscheme_spec"
+root = "Main"

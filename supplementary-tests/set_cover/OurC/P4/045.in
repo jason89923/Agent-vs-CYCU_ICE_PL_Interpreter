@@ -1,0 +1,58 @@
+45
+float v1, y ;
+v1 = 10.5 ; y = 1.25 ;
+
+string b1 ;
+b1 = "Value : " ;
+{ int k2 ;k2 = 0 // a := b
+ ; do { cout << ( (true ? 6
+ : 12) == 6 - 13 )<<
+ '#' <<( " " + "\n" ) << ( ! (false ) ? false ? 8 : 17 : ( 29) )<< "\n"; { int k4 ;k4
+ =
+ 0 ; while (k4 < 2 ){ { int k5; k5 = 0;do { b1 = 7 > 8 ? "Value : " + "hi" : '7' + "\n" ; k5 ++ ;} while ( k5 < 5 ); } { }cout << ( 0.5 )/ 0.5
+ << "\n" ; k4 ++;}} k2
+ ++; }while( k2 < 3 ) ; }
+
+bool Fn6 (float p0 , char val1 ,int p2){ int k9 ; k9 = 0 ; while (k9 < 5){ // x+y
+ {int v10 , v11 ; v10 = 2
+; // x+y
+v11 = 29 ; }b1
+ = 10 / 6
+ +( "x\n" + "OK");k9 ++ // note
+;} }
+ void
+ Fn12 (float & p0) { char cnt , v13[ 10 ] ; cnt
+ = 'z'; v13 [4] = '7' ; v13 [ 5]= 'Q' ;v13 [ 6 ] = ' ' ; v13 [ 7
+]= 'z'; v13[ 8 ] = 'z'; v13[ // x+y
+ 9]= ' ' ; }y = 39 'ab' ;
+ ( true ? 27 : 34 ) ; // x ; y
+b1 += 3 ;
+bool g19, g20;
+
+g19 = false ;
+g20 = true;
+int Fn21(void, p0 ,30 % 7 + 8 ) ; Fn12( y );
+ { } p0 = // note
+ ' ';}
+g20 = false;}
+string Fn28 ( void ) { { int v29
+ ; v29 = 24; }{ int k30 ;k30 = 0 ; do{b1 += ( "\n" + "OK" ) ; 'a' ; k30
+ ++ ; }while ( k30 < 2 ); }float v31
+ , v32[ 6 ] ; v31 = 0.2 ; v32 [ 0 ] = 1.25 ; v32 [
+ 1 ]= 7.
+ ; v32 [ 2 ]
+ = 1.5 ; v32 [ 3 ] = 2.5 ; v32 [4 ] =
+ 100.5 ;v32 [ 5 ] = 100.5 ; float z // ok;
+ , _u ,arr;z = // x+y
+ 0.5 ;_u = 3.0; arr = 1.5 // x+y
+ ;return b1 += 27 + // x+y
+23 ; }
+bool Fn33 ( int p0, int p1 ) {p1 = p0 ++
+ ;string
+ v34 ; v34 = "--" ;g20 = (
+ Fn6 (v1 ,'z' ,14 ) ) && ( ! true ? 6 <= 0 : p1 > 13 ) ; return g20 ? 10.5 == 14 : Fn6 ( 3.0,'Q' , 9) ; }
+cout << int( "a b" ) ;
+bool Fn35 ( char p0 ) ListFunction( "Fn28" ) ;
+
+ListFunction( "Fn33" ) ;
+Done();

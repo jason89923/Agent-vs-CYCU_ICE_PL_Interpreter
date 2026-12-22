@@ -1,0 +1,3 @@
+89
+(define a 2.5)
+(define myCons +) (myCons string<? (write a)) 

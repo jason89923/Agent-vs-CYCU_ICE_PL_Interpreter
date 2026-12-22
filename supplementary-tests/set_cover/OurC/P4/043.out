@@ -1,0 +1,179 @@
+Our-C running ...
+> Definition of a2 entered ...
+> Statement executed ...
+> Definition of c1 entered ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Definition of cnt entered ...
+> Statement executed ...
+> Definition of v1 entered ...
+> Statement executed ...
+> Statement executed ...
+> Line 1 : undefined identifier 'chArray1'
+> 128.625
+
+
+3034.500
+OK
+
+128.625
+
+
+3034.500
+hi
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+OK
+
+128.625
+
+
+3034.500
+hi
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+OK
+
+128.625
+
+
+3034.500
+hi
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+OK
+
+128.625
+
+
+3034.500
+hi
+
+128.625
+
+
+3034.500
+x
+
+
+128.625
+
+
+3034.500
+x
+
+
+Statement executed ...
+> Statement executed ...
+> Statement executed ...
+> Definition of Fn8() entered ...
+> Statement executed ...
+> Statement executed ...
+> Definition of Fn13() entered ...
+> Line 1 : unexpected token ')'
+> Definition of Fn21() entered ...
+> a2
+c1
+cnt
+v1
+Statement executed ...
+> Definition of Fn22() entered ...
+> Line 1 : unexpected token '.5'
+> Statement executed ...
+> int Fn13() {
+  string v14, c1 ;
+  v14 = "a b" ;
+  c1 = "Value : " ;
+  return + ( 32 ) ;
+}
+Statement executed ...
+> char Fn21( bool p0 ) {
+  if ( ( false ) )
+    p0 = v1 >= ( v1 *= v1 + v1 ) ;
+  if ( ! p0 )
+    p0 = ( v1 += 36 ) > v1-- * ( 27 + v1 ) ;
+  return 'a' ;
+}
+Statement executed ...
+> char Fn22( void ) {
+  int k27 ;
+  k27 = 0 ;
+  do {
+    '#' ;
+    cout << v1 << ( 1 + 18 < 7. - 2.5 ) << "\n" ;
+    k27++ ;
+  }
+  while ( k27 < 4 ) ;
+}
+Statement executed ...
+> char Fn8() {
+  int k9 ;
+  k9 = 0 ;
+  while ( k9 < 3 ) {
+    int k10 ;
+    k10 = 0 ;
+    while ( k10 < 1 ) {
+      '#' ;
+      k10++ ;
+    }
+  }
+}
+Statement executed ...
+> Our-C exited ...

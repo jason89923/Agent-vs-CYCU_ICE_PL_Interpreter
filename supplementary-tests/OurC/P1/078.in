@@ -1,0 +1,7 @@
+78
+b := 0.2 ;
+ ( // note
+ 27 - - b ) ; salary := b * 57;
+( b + - salary / 8 )* salary // cout << x
+ ;
+quit

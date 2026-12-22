@@ -1,0 +1,34 @@
+120
+int // cout << x
+ arr;
+arr = 7 ; string f1 ;
+f1 = " " ;
+{ }
+char v2 , v3, v4 [ 8 ] ;
+v2 = 'z' ;
+v3 = 'Q' ;
+cout << << 12 + arr << 20 / 2 << v3 << "\n" ;
+bool c1 ,v5; c1 = false ;
+v5 = true ;
+ListAllVariables (); // c
+v2 ; // x ; y
+bool b1 , v6; b1 = true;
+v6 = false ; // c
+cout << * arr;
+bool y [ 6 ] ;
+y[ 0]= false;
+
+y// hello
+
+y = true;
+y[ 4 ] = true ; // x ; y
+y[5 ]= false;
+
+{int k8 ; k8 = 0 ; while( k8 <
+ 1 )
+ { cout << ! y [ 4 ]<< (arr < arr || arr == // a := b
+ 15 ) // a := b
+<< "x\n" << (10 != ( .5) ) << "\n"; ! v5 && ( b1) ;cout <<( v3 = 'Q' ) << - .5 << ( f1 = "\n" ) +( "OK" ) ;k8 ++; }}
+a2 ;
+
+Done();

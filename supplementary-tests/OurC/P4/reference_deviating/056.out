@@ -1,0 +1,74 @@
+Our-C running ...
+> Definition of v1 entered ...
+> Statement executed ...
+> Definition of cnt entered ...
+Definition of z entered ...
+> Statement executed ...
+> Statement executed ...
+> Definition of b1 entered ...
+> Statement executed ...
+> Statement executed ...
+> Line 1 : undefined identifier 'k3'
+> Statement executed ...
+> Definition of F() entered ...
+> Definition of G() entered ...
+> Line 2 : unexpected token ':'
+> Line 1 : unexpected token ':'
+>
+
+
+
+
+
+
+
+7
+7
+
+
+
+
+
+
+
+
+7
+7
+
+
+
+
+
+
+
+
+7
+7
+
+
+
+
+
+
+
+
+7
+7
+
+
+
+
+
+
+
+
+7
+7
+Statement executed ...
+> Line 2 : unexpected token '='
+> Definition of s1 entered ...
+> Statement executed ...
+> Line 2 : unexpected token '--'
+> Line 1 : unexpected token 'string'
+> Line 3 : undefined identifier 'Fn29'
+> Our-C exited ...

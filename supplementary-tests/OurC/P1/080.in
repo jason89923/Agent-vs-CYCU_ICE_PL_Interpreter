@@ -1,0 +1,10 @@
+80
+abc := 7 ;
+abc := abc * (58 * + 46) * abc - abc ;
+ + // TODO
+ 10. // hello
+ / 21 + ( // end
+ 0053 )+ abc
+ * abc ;
+
+quit

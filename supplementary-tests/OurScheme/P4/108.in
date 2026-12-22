@@ -1,0 +1,3 @@
+108
+(define x1 (cond (else (display-string "@#$1\\\""))))
+(define x1 (string<? x1 ";\"\\\"\tHi") )

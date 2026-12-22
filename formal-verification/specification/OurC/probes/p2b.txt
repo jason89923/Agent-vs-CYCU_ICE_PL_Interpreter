@@ -1,0 +1,43 @@
+int x;
+x = 1 ; // c
+
+y ;
+x = 1 ;   
+
+  // c
+y ;
+x = 1 ;
+// c
+y ;
+x = 1 ;   // abc
+y ;
+x = 1 ;
+     y ;
+x = 1 ; // ab
+   y = 3 ;
+x = 1 ; y
+;
+Done();
+#####
+int x;
+x = 
+// c
+
+y ;
+x = $
+y ;
+Done();
+#####
+int x ;
+if ( x > 1 ) x = 1 ;
+y ;
+if ( x > 1 ) x = 1 ;
+
+y ;
+if ( x > 1 ) x = 1 ; y ;
+if ( x > 1 ) x = 1 ; // c
+y ;
+if ( x > 1 ) x = 1 ;
+// c
+y ;
+Done();

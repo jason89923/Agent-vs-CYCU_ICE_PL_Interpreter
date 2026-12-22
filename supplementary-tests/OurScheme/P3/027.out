@@ -1,0 +1,8 @@
+Welcome to OurScheme!
+
+> myCons defined
+
+> ERROR (incorrect number of arguments) : cons
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

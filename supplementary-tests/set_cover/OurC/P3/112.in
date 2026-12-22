@@ -1,0 +1,18 @@
+112
+int cnt[ 8 ] , Sum; // c
+cnt [ 0]= 3;
+cnt [ 1 ] = 22; // x ; y
+cnt[ 2 ]= 19; cnt [ 3] = 9 ; // x ; y
+cnt [ 4 ] = 1 ;
+char v2 ,c1; v2 // if ( x )
+ = '7' ; // x ; y
+c1 = 'z' ; { int k3; k3 = 0; while ( k3 < 4 ) { cout << cnt [4 - 1 ]-(
+ 11 + 25 ) <<( 1.25, 23 ) <<( 18 % 8 ) << "\n" ; cout << ( cnt [1]> 1.5 ? c1 = v2 : v2) << true << 2.5 <<
+ "\n" ; cout
+ << ( false ) << cnt
+ [ k3 ]+ ( cnt [1 ] ) << "\n" ; k3 ++;
+ } } char y ,v4 ; // x ; y
+
+Done ( 
+ ) 
+ ;cout << 10 ;

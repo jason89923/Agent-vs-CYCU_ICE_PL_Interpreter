@@ -1,0 +1,11 @@
+67
+; char a1[ 8 ] ;
+a1[ 0]= '#' ;
+float v6 , v7 , v8 [8 ] ; v6 = 0.2 ;
+float g9,v10 ;
+cout << 10.5 <<( "\n" ) << // hello
+a1[ 0] <<( false ? "OK" : "--" // x+y
+ ) ;
+
++; }
+Done();

@@ -1,0 +1,8 @@
+Welcome to OurScheme!
+
+> ( quote
+  1
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

@@ -1,0 +1,3 @@
+68
+(define b 'b)
+(string=? b (display-string 5) ) 

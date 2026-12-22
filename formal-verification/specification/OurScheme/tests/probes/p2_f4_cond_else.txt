@@ -1,0 +1,9 @@
+1
+(define else 3)
+(cond (else 1) (#t 2))
+(cond (#f 1) (else 2 3))
+(cond ((> 1 2) 1) (else))
+(cond (1 2) (else 3) (else 4))
+(define else nil)
+(cond (else 1) (else 2))
+(cond (else 1) (#f 2))

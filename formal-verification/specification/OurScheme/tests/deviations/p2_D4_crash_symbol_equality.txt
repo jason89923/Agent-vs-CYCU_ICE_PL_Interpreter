@@ -1,0 +1,6 @@
+1
+(equal? 'a 'b)
+(equal? 'a nil)
+(eqv? #t 'a)
+(equal? car 'a)
+(exit)

@@ -1,0 +1,3 @@
+32
+bool v4 ;
+ListVariable ("v4" ); Done();

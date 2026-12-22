@@ -1,0 +1,2 @@
+94
+(define lst (string-append "\n()" (display-string "\\n\n\q \n\q") ))

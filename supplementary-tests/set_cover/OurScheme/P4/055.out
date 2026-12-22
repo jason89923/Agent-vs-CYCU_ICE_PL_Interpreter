@@ -1,0 +1,8 @@
+Welcome to OurScheme!
+
+> a defined
+
+> -3ERROR (unbound symbol) : CONS
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

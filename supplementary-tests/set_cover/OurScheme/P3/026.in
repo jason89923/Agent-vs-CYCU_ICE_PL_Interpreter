@@ -1,0 +1,3 @@
+26
+(define b >= )
+(cond ((list? (real? b)) a) ((car 1) <= ))

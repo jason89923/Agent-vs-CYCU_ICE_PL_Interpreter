@@ -1,0 +1,6 @@
+1
+(number->string 1234567.891)
+(number->string 16777217.0)
+(number->string 99999999999999999999)
+(number->string 3.5)
+(exit)

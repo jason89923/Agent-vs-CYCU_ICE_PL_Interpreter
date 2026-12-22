@@ -1,0 +1,17 @@
+Welcome to OurScheme!
+
+> b defined
+
+> ERROR (unbound parameter) : ( cond
+  ( ( >
+      -4
+      7
+    )
+    "\'(1 . 2) \a\n"
+  )
+)
+
+> ERROR (< with incorrect argument type) : nil
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

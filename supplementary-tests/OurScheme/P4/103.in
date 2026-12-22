@@ -1,0 +1,3 @@
+103
+(define (nv2 x) (cond ((> x 5) x)))
+(let ((y (lambda (car) 1)) (z (nv2 1))) r )

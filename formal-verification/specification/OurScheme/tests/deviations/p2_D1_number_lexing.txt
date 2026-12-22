@@ -1,0 +1,7 @@
+1
+(number? '++1)
+(number? '1e5)
+(number? '1d)
+(symbol? 'Infinity)
+(+ 1e5 1)
+(exit)

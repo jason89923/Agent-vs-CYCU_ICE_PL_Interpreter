@@ -1,0 +1,8 @@
+Welcome to OurScheme!
+
+> x1 defined
+
+> ERROR (unbound symbol) : lst
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

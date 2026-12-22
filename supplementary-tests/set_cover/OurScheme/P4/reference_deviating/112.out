@@ -1,0 +1,18 @@
+Welcome to OurScheme!
+
+> b defined
+
+> fact defined
+
+> c defined
+
+> #<procedure lambda>
+
+> ERROR (unbound symbol) : q
+
+> 1
+
+> ERROR (unexpected token) : atom or '(' expected when token at Line 1 Column 1 is >>)<<
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

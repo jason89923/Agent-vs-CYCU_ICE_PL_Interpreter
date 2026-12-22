@@ -1,0 +1,8 @@
+82
+002 ; monthsPerYear := 59
+ * 4
+ ; // c
+v_2 := 35 // x+y
+ + monthsPerYear * 48 ;
+( v_2 * v_2 / ( 11 ) ) * - 11 * monthsPerYear;
+quit

@@ -1,0 +1,14 @@
+Welcome to OurScheme!
+
+> a defined
+
+> f defined
+
+> nv defined
+
+> ERROR (no return value) : ( nv
+  1
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

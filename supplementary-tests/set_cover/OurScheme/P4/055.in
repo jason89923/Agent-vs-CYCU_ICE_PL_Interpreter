@@ -1,0 +1,3 @@
+55
+(define a -3)
+(cond ((write a) CONS ))

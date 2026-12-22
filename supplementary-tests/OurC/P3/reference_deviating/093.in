@@ -1,0 +1,15 @@
+93
+float v2 // $ @ #
+ ; v2 = .5 ;
+bool z ;
+z = true;
+string v5;
+v5 = "Value : ";
+{ int k6 ; k6 = 0 ;do{ cout <<(true ? v5 : "\n" ) +( "OK" )<< (
+ z ? // x+y
+ 8 : 5 ) << "\n";cout <<(v5 += "a b")
+ << // note
+(( z )? false ? v2 : v2 : v2 +
+ 39) << "\n";
+ if ( (z ? 28 : 14 ) != v2) k6 ++ ;}while ( k6 < 1) ;} // x ; y
+Done();

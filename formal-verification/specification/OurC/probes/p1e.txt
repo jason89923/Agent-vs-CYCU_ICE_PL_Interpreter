@@ -1,0 +1,14 @@
+abc := 1;
+ABC;
+aBc + 1;
+xyz;
+Xyz := 5;
+xyz;
+quit
+#####
+QUIT
+quit
+#####
+Quit := 5;
+quit;
+quit

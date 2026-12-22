@@ -1,0 +1,8 @@
+void F() { int x ; }
+void F() { int x ; }
+void F() { int y ; }
+int F( int a ) { return a ; }
+int x ;
+int x ;
+float x ;
+Done();

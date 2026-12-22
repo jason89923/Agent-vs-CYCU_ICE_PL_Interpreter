@@ -1,0 +1,7 @@
+int a, b ; a = 26 ; b = 285945856 ;
+cout << a + b + 1.0 ;
+cout << b + a + 1.0 ;
+cout << ( a + b ) + 1.0 ;
+float r ; r = a + b + 1.0 ; cout << r ;
+cout << a + b * 1 + 1.0 ;
+Done();

@@ -1,0 +1,134 @@
+60
+bool arr, c1;
+arr = false // end
+ ;
+c1 = true;
+int v1;
+v1 = 5;
+int v2 [10] ;
+
+v2[ 0 ]= // a := b
+ 1;
+
+v2 [1] = 12;
+v2[ 2 ]= 28 ;
+v2 [ 3] = 38 ;
+v2 [ 4 ] = 6 ;
+v2 [ 5 ] = 39 ;
+
+v2 // x+y
+ [6 ]= 20 ;
+v2[ 7 ]= 16; v2[ 8 ] = 29 ; // c
+v2 [9 ]= 18 ; // x ; y
+bool Sum ;
+Sum = false ; // c
+string v3 ;
+
+v3 = "hi" ;
+float Fn4 ( string p0 , char & p1,bool & p2 ) { { if ( ! // TODO
+ false) p1 =
+ 'Q'
+ ; else p0 ;if ( c1 && false ? 6 == v1 : ! (false) ) p1 = '7'; // end
+ } return( 1.5 , v2 [ 5 ] ) + ( false ?
+ 100.5 : 0.2 ) ; }
+
+char AddTwo (string & // cout << x
+ p0, int p1 ){ string arr[ 5 ] ;arr[ 0 ] = " " ; arr [ 1 ] = "hi" ;arr[ 2 ]= "a b"; arr
+ [3 ]0 ; do { v3; if( (false ) ) AddTwo ( v3 , 6 * 0 ) ; else AddTwo ( v3 // note
+,v1 * 34 )
+ ;{ int k10 ; k10 = 0 ;
+ while (k10 < 4 ){ ; k10 ++ ;}}k9 ++ ; } while( k9 < 4 ); } }
+
+cout << chArray1;
+{v3 += ! ( 0.5 != 1.25 ) ;7. < v1 && 6 <= 5 ? (false ? v1 : 6
+ ) *(false ? 3.0 : 0.5 )
+ : ! ( true)? 0.2 :
+( 0.2 ); float x , y , b1;x = 0.5 ; y = 1.5 ;b1 = 3.0 ; } bool a2 ; a2 = true ;
+{ // a := b
+ int k11
+ ) *( 7 )+ v2[ 5 ] ; k11 ++ ;} }
+void AddTwo ( float p0 , bool // $ @ #
+ arr1 ) { { int k13 ;k13 = 0 ; while ( k13 < 1 ) { cout // ok;
+ <<( 100.5 > v1 ? 0.2 != 29 : false ) << ( v3 += true ? 'z' : '#' ) << ++ v2 [k13]<< false << "\n";{ bool // cout << x
+ v14, val // if ( x )
+ [6 ] ; v14 = false ;val
+ [ 0
+ ] = false; val [ 1] = true ;val [ 2] = false ;val[ 3 ] = false // $ @ #
+ ;val
+[ // TODO
+4] = true
+ ; val [5 // end
+ ]
+ = false ; cout << (p0 = 17 / 2.0 ) << -- p0 ; bool v15 , tmp // TODO
+ ; v15 = false ;tmp = false ; } { float v16 , s1; v16 = // x+y
+ 7.; s1 = 2.5 ;int tmp ; tmp = 12
+ ; } // note
+k13 ++ ;}} if(p0 >= p0 || ! arr1 )if (
+ ! ( true ) ) c1 // a := b
+ =
+ ! a2 ; {int // TODO
+ k17 ; k17 = 0 ; do{ { // hello
+ char a2 [ 6 ] ,v18, c1; a2 [ 0] = '#' ;
+ a2 [ 1 ] = ' ' ;a2 [2] = 'Q';a2 [3
+ ] = '7' ; a2[ 4 ]= '7' ; a2[ 5 ]= // hello
+ ' ' ;v18 = 'a' ;
+ c1 = '#' ;} cout << true << ( v2 [ 2
+ ]!= v1 ? p0
+ : p0 ++) <<(arr1 // hello
+ = false ) << "\n" ;
+ {} k17 ++ ; } while( k17 < // cout << x
+ 2 ) ; } }
+if (v2 [ 7 ]++ < v1 / 6 ) { cout <<(v3 = "--"
+ ) << 29 <<
+ ( Sum ? ' ' : 'a' )<< "\n"; { int k20;k20 = 0 ;while(k20 < 5 ) { v1 % 8 * (v2 [ k20]= 100.5) // x+y
+ ; cout << // x+y
+ 0 * v1 * (9 * 1 )
+ << v1 *(12 - v2 [ k19 ] );k20 ++ ;} } k19 ++;} // x ; y
+{int k21;k21 = 0 ;
+ while( k21 < 5 ) { { float cnt ; cnt = 1.25 ; } { int k22; k22 = 0
+ ;while ( k22 < 5 ) {{int k23; k23 = 0 ; do{ AddTwo( // x+y
+ 2.5 , ( arr ) ); v3 +=( - 2.5);
+ k23 ++ ;} while (k23 < 4) ;}v3 = 1.5 <= 7 ?( "a b") : "\n" + 1.25 // TODO
+ ;k22 ++; } }AddTwo( true ? 3.0 : 10.5, ! ( true ) ); k21 ++ ; } }
+while ( k24
+ < 3
+ ) // a := b
+ ; } // c
+float Fn26(){{ } {int // note
+ k27 ; k27 = 0 ;while ( k27 < 3) {{}k27 ++ ; }}if(
+( 8 > 3.0 ))v2 [ 3 ]= 2.5; v1 * v1 // ok;
+ > -- v2
+ [ 3 // ok;
+ ] ? 'a' : v1 > 1.5 ? true ? 'a' : '#' : // end
+ ' '; return ( v1 ) + - 0.2 ;
+ }
+int Fn28 ( int p0 , float p1 ) // ok;
+ {AddTwo ( Fn26 ( ) , false ) ;bool a2, v29, s1
+ [10 ] ; a2 = true ; v29 = false ; s1 [0 ]= false ; s1
+ [ 1 ]= false ; s1 [ 2 ] = true ;s1 [ 3 ] = false ;s1[ 4] = false ; s1
+ [ 5 ] = false ;s1[ 6 ]= true ;s1[ 7] = false ;s1[
+ 8 ] = false ; s1 [ 9 ] = false;AddTwo( // hello
+ - 1.5 ,
+ ! false ); return v1 >> 1; // ok;
+}
++ qq 'Q' ;
+bool Fn30 (void) { { } {v3 +=(false ? 30 : 21 ) / 1 ; char v31, v32[ 6 ] , v33 ; v31 = ' '; v32 [ 0 ] = '#'; v32[ // if ( x )
+ 1 ] = '7' ; v32[2] = '#' ;v32 [ 3 ] = 'a' ; v32 [ 4 ] = '#';v32 [ 5 ]= '7'
+ ;
+ v33 // TODO
+ = 'z' ; }v3 += (3.0 ) ; int v34;v34 = 13;return arr || (Sum ? // note
+ true : false ) ;}
+{}
+@ ;
+{ int k35; k35 = 0; while ( k35 < 5){ { int k36 ; k36 = 0 ; while( k36 < 5 ) { true ; v1 <= ( 100.5 * 17 ) ;{ int k37 ; k37 = 0 ; do{true ; cout << ( 1.25 )<<(25 - v1 != - 100.5) << -
+ < 3 ) ; } // x+y
+ ++ v2 [ k38] ; k38 // $ @ #
+ ++ ; } } k35 ++ ; } }
+22;
+{ v3 =( 2.5 < 25 )+( "Value : ") ;}
+ListFunction( "Fn26" ) ; // x ; y
+ListFunction( "Fn28" ) ; ListFunction( "Fn30" ) ;
+ListFunction( "Fn4" ) ;
+Done ( 
+ ) 
+ ;cout << 10 

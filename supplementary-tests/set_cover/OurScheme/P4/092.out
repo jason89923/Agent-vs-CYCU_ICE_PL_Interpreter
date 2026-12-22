@@ -1,0 +1,13 @@
+Welcome to OurScheme!
+
+> a b@#$ERROR (unbound condition) : ( cond
+  ( ( <
+      304.800
+      0
+    )
+    set!
+  )
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

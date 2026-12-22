@@ -1,0 +1,30 @@
+122
+float z, v1; // c
+z = 1.5; v1 = 10.5 ;
+string s1 [ 5 ] , "Value : " ;
+int tmp [ 8 ] ; // c
+tmp [0 ] = 6 ;
+tmp [ 1 ]= 13 ;
+tmp[ 2 ] = 28 ;
+tmp[ 3 ] = 15; // c
+tmp [ 4 ] = 38; // x ; y
+tmp[5 ] = 23; // x ; y
+tmp [ 6 ] = 1;
+tmp [7 ]= 37 ; bool v2 [10 ] ; // x ; y
+v2 [ 0 ]= true ; // c
+v2 [1 ] = true ;
+
+int k5 // a := b
+ ;
+k5 = 0
+ ; while( k5 < 4 ) { {string val , arr ,b1;val = "x\n" ;arr = "hi" ; b1 = "\n" ; string v6 ; v6 = "hi";cout <<( tmp[ k5 ] != v1 && tmp [ k5 ]>= 3.0 )
+ <<
+ 'z' << ( tmp [k5 ] * v1
+)<< "\n" ; } k5 ++ ;}} // c
+iftmp [7 // a := b
+]*= ++ tmp [ 3 ] ; else// c
+cout << undefinedVar ;
+. ;
+tmp [ 0 ] /= 3
+ ;
+Done();

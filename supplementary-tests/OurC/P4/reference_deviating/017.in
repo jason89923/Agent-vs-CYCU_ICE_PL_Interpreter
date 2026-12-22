@@ -1,0 +1,15 @@
+17
+int tmp // x+y
+ ,_u ;
+bool g1 ; // c
+string G ( char // 123
+p0 , char p1 , int & p2 )
+ {tmp = 3; char y
+ , Sum;y = ' ';Sum = '7' ; return ( false) ?
+ (" " ) : "x\n" ; }
++ undefinedVar G ;
+char G ( int p0, char & p1 ,float & p2 ) // ok;
+ {char v2 , a2 ; v2 = 'a' ; v2 = 'Q' ;v2 [ 2 ]= 'Q' ; v2[ 3 ] = v2 [5 ] = '7' ; v2 [ 6] = '#'; v2[ 7 ]= 'z' ; a2 = 'z' ;} g1 = 38 * 10 + - 0.5 > 0.5;
+Done ( 
+ ) 
+ ;

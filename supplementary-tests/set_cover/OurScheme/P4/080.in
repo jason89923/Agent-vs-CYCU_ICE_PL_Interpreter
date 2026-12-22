@@ -1,0 +1,2 @@
+80
+(display-string (display-string (symbol->string 'sym)))

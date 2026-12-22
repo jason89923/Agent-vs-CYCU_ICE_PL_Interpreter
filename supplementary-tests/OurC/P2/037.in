@@ -1,0 +1,4 @@
+37
+int Fn2 ( ) {bool x ;} // x ; y
+ListFunction ( "Fn2") ;
+Done();

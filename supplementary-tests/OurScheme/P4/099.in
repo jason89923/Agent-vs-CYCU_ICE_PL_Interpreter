@@ -1,0 +1,2 @@
+99
+(string-append (create-error-object "?(1 . 2)()c0") (symbol->string 'sym))

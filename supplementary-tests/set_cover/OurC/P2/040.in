@@ -1,0 +1,6 @@
+40
+float c1 ; bool v1 ; if ( c1 ) cout < ( v1
+ ) < "hi";
+
+< "--" ;
+Done();

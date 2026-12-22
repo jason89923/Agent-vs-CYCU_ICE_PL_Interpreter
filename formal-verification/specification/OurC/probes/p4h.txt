@@ -1,0 +1,16 @@
+int c[3] ; int i ; float f ; c[0] = 32 ; i = 32 ; f = 1.5 ;
+int One() { return 1 ; }
+void G( int v ) { cout << v << "|" ; }
+G( i - 2 ) ;
+G( -i + 1 ) ;
+G( One() + 5 ) ;
+G( ( 1 ) + i ) ;
+G( i++ ) ;
+G( i ) ;
+G( c[0] * 2 ) ;
+G( 3 + i * 2 ) ;
+G( i > 3 ? 7 : 8 ) ;
+G( i = 5 ) ;
+G( i ) ;
+cout << One() + 5 ;
+Done();

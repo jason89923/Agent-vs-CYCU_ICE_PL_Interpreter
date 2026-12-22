@@ -1,0 +1,5 @@
+1
+(define (f car) car)
+(f 3)
+(define (g x quote) x)
+(exit)

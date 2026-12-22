@@ -1,0 +1,15 @@
+bool z[6] ;
+z[5] = true ;
+true ? z[5]: z ? [4];
+cout << "after" ;
+Done();
+#####
+int z[6] ;
+z ? 1 : 2 ;
+cout << "after" ;
+Done();
+#####
+int z[6] ;
+z ;
+cout << "after" ;
+Done();

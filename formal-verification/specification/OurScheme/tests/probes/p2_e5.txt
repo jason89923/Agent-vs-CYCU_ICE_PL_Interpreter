@@ -1,0 +1,31 @@
+1
+(define (f x) (eval 'x))
+(f 5)
+(define (f2 x) (eval '(define x 9)))
+(f2 5)
+x
+(read)
+(1 . 2 3) 4
+5
+(read) 6 7
+(begin (display-string "abc") (write '(1 (2 3))) 9)
+(let ( (x 5) (foo (lambda (y) (bar x y))) (bar (lambda (a b) (+ (* a b) a)))) (foo (+ x 3)))
+(define a 10)
+(define (f x) (+ x a))
+(define (g a) (+ a (f 5)))
+(g 30)
+(define (mk n) (lambda (y) (+ n y)))
+(define add3 (mk 3))
+(add3 4)
+(define (cnt) (let ((c 0)) (lambda () (set! c (+ c 1)) c)))
+(define k (cnt))
+(k)
+(k)
+(let ((x 1)) (let ((x 2) (y x)) y))
+(define y 100)
+(define (sety) (set! y 5) y)
+(sety)
+y
+(define (sh y) (set! y 6) y)
+(sh 1)
+y

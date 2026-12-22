@@ -1,0 +1,2 @@
+86
+(string>? (display-string "x\\ntab here\\n!") "\\\";\"\n") 

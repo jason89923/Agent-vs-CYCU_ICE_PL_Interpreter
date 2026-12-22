@@ -1,0 +1,2 @@
+46
+(define s (write (write "\a\t")))

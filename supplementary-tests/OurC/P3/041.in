@@ -1,0 +1,7 @@
+41
+bool b ;
+string s ;
+b = true ;
+s = "ab" ;
+cout << ( b + s ) ;
+Done();

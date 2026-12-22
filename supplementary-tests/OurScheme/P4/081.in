@@ -1,0 +1,2 @@
+81
+(define a (display-string (create-error-object "oops")))

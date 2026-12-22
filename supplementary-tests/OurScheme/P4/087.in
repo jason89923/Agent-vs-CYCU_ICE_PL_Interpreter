@@ -1,0 +1,2 @@
+87
+(string=? "'\ 1\"" (create-error-object "@#$tab here\tx\ "))

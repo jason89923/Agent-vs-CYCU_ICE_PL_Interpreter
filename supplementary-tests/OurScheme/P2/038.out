@@ -1,0 +1,15 @@
+Welcome to OurScheme!
+
+> ERROR (unbound parameter) : ( begin
+  ( cond
+    ( ( =
+        7
+        5
+      )
+      b
+    )
+  )
+)
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!

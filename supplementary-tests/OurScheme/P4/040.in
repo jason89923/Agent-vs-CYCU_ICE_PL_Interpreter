@@ -1,0 +1,2 @@
+40
+(define a (display-string 5))

@@ -1,0 +1,56 @@
+37
+int v1, v2 ;
+v1 = 0 ; v2 = 26;
+bool tmp, arr , v3 ;
+
+tmp = false ;
+arr = false ;
+v3 = false ;
+int _u ; // x ; y
+_u = 21; float Fn4( int // ok;
+ & p0
+ , float arr1) { int k5;k5 = 0 ;do{ {int k6 ;k6 = 0 ; while ( k6 < 2) {- 7. ; ;cout << 'z' << ! false << (true ? arr1 : arr1) ;k6 ++; }}k5 ++; } while ( // a := b
+ k5 < 5 ) ;
+ } if arr = Fn4 ( _u ,3.0 *
+ 18 ) > - 1.25
+++ ;} }
+
+{}
+float v9 ,z[ 10 ],y ;
+v9 = 0.5 ; z[ 0]= .5 ;
+z[ 1 ]= 100.5 ; // x ; y
+z // ok;
+[2] = 0.5.5 ;
+
+y = 0.2 ;
+float Calc (int & p0 , float p1 [ 10 ] )
+ {char v10 , _u ; v10 =
+ 'z';_u = ' ' ; return 11 - 3 + Fn4 ( v1, y); }
+{ int k11 ;k11 = 0 ; while( k11 < 2) { if( v9 <= 3.0 )tmp = ) < _u * v2)cout << "OK" + "--" + ( tmp = v3)
+ << z [ 8 ] ;
+
+int Fn20( float p0 [ 10 ] )
+ { string val, _u; val = "a b" ;
+ _u = " " ; if(v3
+ ) v1 ; else 3.0; } // x ; y
+Fn4( _u , v1 + z [ 1 ]) ;
+cout << 'a' << \ << true ;
+[
+ << 26 / 1 << '#' << "\n" ;
+ }
+
+int Fn25 ( ){ cout << ( true ? 'Q' : 'Q') << ( v9 -= Fn20( z ) ) << "\n" ; (
+ (y
+ )) < - z[
+8]/ 5; char f1 ; f1 = 'z' ; } // c
+ 3]} else y += v2 = + hello135 14 - _u ;
+void H1 (string
+ p0, float & p1 ) {arr = (true ? v2 = 0 : v2
+= 40) >= (31
+ << 1) + v2 ;string tmp, v27 ; tmp = "--"; v27 // note
+ = "\n" ;}
+_u = y * 7 # <( z[ 8 ]) ? 33 :( v2 += 18 ) - 16;
+ListFunction( "Calc" ) ;
+
+ListFunction( "Fn25" ) ;
+ListFunction( "H1" ) ; Done();

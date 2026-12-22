@@ -1,0 +1,6 @@
+3
+int Fn4 ( // ok;
+string & x0 ){} ListAllFunctions ( );
+,;
+;
+Done ( ) ;

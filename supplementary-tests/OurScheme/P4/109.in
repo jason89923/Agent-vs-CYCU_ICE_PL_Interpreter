@@ -1,0 +1,5 @@
+109
+(define a "str")
+(define b 1 )
+(define (g y x z) (string=? (write y) "\n;@#$aThere\\\""))
+(g a b 2)

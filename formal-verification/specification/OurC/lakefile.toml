@@ -1,0 +1,10 @@
+name = "ourc_spec"
+version = "0.1.0"
+defaultTargets = ["ourc_spec"]
+
+[[lean_lib]]
+name = "OurC"
+
+[[lean_exe]]
+name = "ourc_spec"
+root = "Main"

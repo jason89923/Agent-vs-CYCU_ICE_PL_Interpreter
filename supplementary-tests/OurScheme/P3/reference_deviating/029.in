@@ -1,0 +1,2 @@
+29
+(define b 'b) (define (nv x) (cond ((> x 5) x))) (or (eqv? b #f) (nv 1))

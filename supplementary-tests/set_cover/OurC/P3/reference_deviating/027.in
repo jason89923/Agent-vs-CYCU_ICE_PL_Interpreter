@@ -1,0 +1,5 @@
+27
+int x ;
+x = 7 ;
+cout << ( x & x ) ;
+Done();

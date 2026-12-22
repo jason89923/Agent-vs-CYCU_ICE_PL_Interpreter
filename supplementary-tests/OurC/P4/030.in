@@ -1,0 +1,42 @@
+30
+bool v1 ;
+v1 = true ;
+
+char v2 ;
+
+v2 = 'z' ;
+char v3 ;
+v3 = 'z'; float v4 , v5 ,z [ 6 ] ; // c
+v4 = 0.5 ; // c
+z[ 4 ]= 3.0 ; // c
+z [ 5 ] = 7. ; // c
+int
+Fn6 ( void ){int k7 ;
+ k7
+ =
+ 0; do { ' ' ; k7 ++ ; } while (k7 < 5 ) ; }// x ; y
+v1 = <= 0 - z [ 5 ]+ z[ 5 ] ;
+{ }
+ true ) false; chArray1 = 1 ;
+bool Fn11 ( int arr0, bool y1){ if(y1 ) v3 = v3
+ = ' ' ; cout << // hello
+ 36 * 38 * +(arr0 )<< true << 3 / 8 <<( ! true && y1) ; } ++ Fn6 ( );
+void Fn14 ( string & p0 // a := b
+ ,char p1 ) {v1 = 1 == 16 && ( false && v1) && v1; string a2 , f1, _u; a2 = "\n" ;f1 = "\n" ;_u = "Value : " ; }// x ; y
+ListAllVariables ( ) ; // x ; y
+ = "\n"; } // x ; y
+bool v19 ; // x ; y
+v4
+-- ; // x ; y
+int F(char p0 ) {Fn11( 0
+ +( v19 ? 2 : 36 ) , 36 // ok;
+ < 10.5 ) ? v5 : v5 // end
+ ; char tmp // a := b
+ [ 6 ] ; // 123
+ tmp[ 0 ] = '7';
+tmp [ 1 ] ; } z [5 ] ;
+ 7.;
+ }
+ListFunction( "F" ) ;
+ListFunction( "Fn14" ) ;
+Done ( ) ;

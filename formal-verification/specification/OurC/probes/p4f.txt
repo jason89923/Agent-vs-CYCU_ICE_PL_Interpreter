@@ -1,0 +1,7 @@
+int c[3] ; c[0] = 32 ;
+void F( float v ) { cout << v << "|" ; cout << --v << "|" ; cout << v + 1 ; }
+F( c[0] + .5 ) ;
+F( 2.5 ) ;
+float g ; g = 2.5 ; cout << --g << "|" << g ;
+cout << --g + 1 ;
+Done();

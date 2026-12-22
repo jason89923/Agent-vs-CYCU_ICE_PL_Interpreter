@@ -1,0 +1,40 @@
+35
+bool v1, v2 [ 10 ] // end
+ ;
+v1 = false ; v2 [ 0 ] = true ; // x ; y
+v2[ 3] = true; << << v1 << "\n" ;
+char Fn4 ( string p0){ cout << 'a' <<
+ - 29 << "\n" << "\n"; float v5 ; v5 = .5
+ ; return '7' ;}
+int v6,v7 ; // x ; y
+v6 = 33 ;
+v7 = 1 ; void Fn8 () { } char arr [6 // x+y
+ ], tmp [8 ] , val ; // c
+arr [ 0 ] = 'z' ; // x ; y
+arr [1] = 'z' ;
+arr [ 2 ] = '7';
+float Fn9 (char p0 ){ { int k10 ; k10
+ = 0;while( k10 <
+ 4 ){ v6 = 17 +( v7 *= 15 ) ;Fn4 ("--" ) ; k10 ++; } }float v11
+, y ; // note
+ v11 = 1.5 ; y = 0.2 ; cout << - v11 - v7 * 100.5 <<
+ 2.5 - - 10.5 << - y << "\n" ;return -
+ .5; } // c
+{ int k12; k12 = 0;while ( k12 < 5 // end
+) // end
+ { {int k13 ; k13 = 0 ; while( k13 < 5) {if( 2.5 + 3.0 > 2.5 ) v1 = 6 != 0.5 ; { v6 %= 3; ;arr [2] = val = '7' ; } k13 ++ ; } } k12 ++; } }
+25 // note
+ ; // x ; y
+bool G () { // x+y
+ int k15 ; // note
+ k15 = 0 ; while ( k15 < 1 ) { val ;k15 ++ ; }
+ } // c
+v2 [ 4 - 1 ] ` = ! false ;
+cout << "OK" <? // end
+ 'Q' : tmp [4] ; }
+cout << 11 << Fn9 ( true ? val : 'a' ) << ( 0.2 + 19 )* Fn9 ( '7')<< "\n" ;
+string v21 ; // x ; y
+v21 = " " // if ( x )
+ ListFunction( "Fn9" ) ;
+ListFunction( "G" ) ; // c
+Done();

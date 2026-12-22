@@ -1,0 +1,7 @@
+43
+float y ;
+string s ;
+y = 2.5 ;
+s = "ab" ;
+cout << ( y + s ) ;
+Done();

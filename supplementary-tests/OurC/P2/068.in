@@ -1,0 +1,10 @@
+68
+string val,cnt ;
+void Fn2 ( int & // note
+ p0 , bool p1 // ok;
+ ,char & p2) {while ( 7.
+ ? 68 : val ) p1 <( p0 %= p2 ) ; char f1 , v3 // note
+ ,
+ tmp; return f1 ++;}
+bool cnt;
+Done();

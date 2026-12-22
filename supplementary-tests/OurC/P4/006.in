@@ -1,0 +1,9 @@
+6
+Fn12( void )
+string b1 = "Value : "; return "x\n" ; }
+;
+
+
+Done ( 
+ ) 
+ ;cout 

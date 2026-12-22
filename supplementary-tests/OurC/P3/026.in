@@ -1,0 +1,5 @@
+26
+float y ;
+y = 2.5 ;
+cout << ( y ) ;
+Done();

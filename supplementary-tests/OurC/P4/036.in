@@ -1,0 +1,59 @@
+36
+float s1, v1 , b1 [ 5] ; // x ; y
+s1 = 7. ;
+
+v1 = 10.5 ;
+
+b1 [0 ] = 2.5;
+b1[ 1 ]= 3.0 ; b1 [2 ] = 0.2 ; // x ; y
+b1 [ 3 ]= 100.5 ;
+b1[4] = 10.5 ;
+string Sum [ 10 ] ;
+Sum[ 0 ] = "x\n" ;
+Sum [1 ] = "\n" ;
+Sum[6 ] = "x\n"; // x ; y
+Sum[ 7 ]= "OK" ;
+Sum [ 8] = // note
+ " " ;
+Sum [ 9 ] = "\n" ;
+
+bool v2; // c
+v2 = false ;
+ListAllFunctions () ;
+char v3 , _u , a2 ;
+v3 = 'z' ;
+_u = ' ' ;
+
+a2 = '#';
+Sum [1] = ( false ?
+ '7' :
+ 'a'
+ ) +( "a b" + "--" ) ; ListAllVariables ( ); char Fn4(float p0) { if(
+v2 && v2) _u = 14 // note
+ < 20 || ( false || true ) ? ' ' // if ( x )
+: '#' ; else cout << 31 + 1 // if ( x )
+ + ( v2 ? 1 : 3)<< ++ b1 [ 4]
+<< ( false && true ? true ? _u : '7' : 'z') << _u << "\n" ;{ }if( false && false) return v3; return '7' ; }
+int Fn16 ( ) { a2 = 38 < 38 || 32 < b1 [ 0 ]? (true ) ? v3 : v3 : ' ' ; Fn4( 0 +( 0.5 )) ; bool // $ @ #
+tmp [10 ]; tmp [0 ] = true ; tmp [1 ] = false ; }
+bool Fn20 (){
+ bool f1 // end
+ ,a1 [ // TODO
+10 ] ; f1 = true
+ ; a1[ 0] = true ; a1 [1 // 123
+ ]= true ;a1[ // cout << x
+ 7 ] = false ;
+ a1 [ 8]= true ; a1 [ 9]= true ; return Fn16 ( ) == v1;} // x ; y
+{{; }}
+if ( Fn20 ()) { v1 -= 0.5 != s1 ? // end
+ - s1 : 3 / 4 ; float v24 ,y , arr ; v24 = 10.5 ; y = 7. ; arr = 3.0
+ ; }@ ;
+while (k26
+ < 4);}
+cout << // ok;
+ ( 6 - 22) / 3
+ << "\n" ;
+chArray1 = 1;
+ListFunction( "Fn4" ) ;
+
+Done();

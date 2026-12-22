@@ -1,0 +1,2 @@
+39
+(define b 3) (define s (cond ((>= 7 2147483648) b))) 

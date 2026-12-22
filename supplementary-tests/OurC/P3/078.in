@@ -1,0 +1,12 @@
+78
+string a1 ;
+string a2 ,v5 , v6 [6 ] ; // c
+a2 = v5 = "--" ;
+v6 [0 // $ @ #
+ ] = "hi"; v6 [ 2 ]= "hi"; // x ; y
+v6 [ 3 ] = "\n"; v6[ 4] = "hi" ; // c
+" ";
+cout << (true ?
+ a2 : a1 ) + ( v6 [ 3 ]+= // note
+ 3.0) ; // x ; y
+Done();

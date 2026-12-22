@@ -1,0 +1,13 @@
+Welcome to OurScheme!
+
+> b defined
+
+> fact defined
+
+> c defined
+
+> #<procedure lambda>
+
+> ERROR (unbound symbol) : q
+
+>

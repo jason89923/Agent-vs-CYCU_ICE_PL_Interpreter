@@ -1,0 +1,2 @@
+50
+(cond ((display-string "") set! )) 

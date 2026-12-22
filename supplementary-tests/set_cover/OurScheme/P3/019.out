@@ -1,0 +1,8 @@
+Welcome to OurScheme!
+
+> g defined
+
+> #<procedure g>
+
+> ERROR (no more input) : END-OF-FILE encountered
+Thanks for using OurScheme!
